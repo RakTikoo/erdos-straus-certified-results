@@ -4,9 +4,11 @@
 > checking. Every number in this package can be reproduced from the
 > included code and data; nothing here requires trusting the prose.
 
-This package contains three independent, self-verifying
-components: two computational results (Components 1 and 2, v1.0.0)
-and two proved pattern-level lemmas (Component 3, added in v1.1.0). The exact claims are stated in CLAIM.md (the comparator
+This package contains four independent, self-verifying
+components: two computational results (Components 1 and 2, v1.0.0),
+two proved pattern-level lemmas (Component 3, added in v1.1.0),
+and four subgroup-class pattern statements (Component 4, added in
+v1.2.0). The exact claims are stated in CLAIM.md (the comparator
 file); SCOPE.md states what each component does and does not cover;
 NOVELTY.md gives the graded novelty verdict with its search limits.
 No claim about the Erdős–Straus conjecture itself is made anywhere
@@ -107,6 +109,63 @@ corroboration scripts read one input table, included at
 wild6/data/b5_data_reached.csv at the relative path the scripts
 expect, and reproduce the included results JSONs exactly.
 
+## Component 4 — subgroup-class pattern results (bundle2/)
+
+Four statements (C–F) about subgroup classes of patterns at
+shifts 11, 19, 23, 31 in Dahan's framework, with full proofs,
+corroboration computations, the classification record, and a
+novelty audit (bundle2/README.md is the component's own
+description and scope statement; the audit is
+bundle2/audit/NOVELTY_AUDIT_2.md). The subgroup H_c(n) is Dahan's
+definition (Paper I, section 4.2.2); the subgroup-class framing
+itself is not claimed as this programme's.
+
+- **Statement C — (OGF-PM1).** At every admissible shift, a prime
+  with (n/ℓ) = −1 whose K_ℓ factors are all = ±1 (mod ℓ) has
+  ratio exactly 1/2. This is the **uniform generalisation of this
+  programme's own earlier instances** (its Cycle 9 Theorem Z19-m
+  at ℓ = 19 and Cycle 11 Theorem Z43-21 at ℓ = 43), not a wholly
+  new result; what is new is only the all-ℓ statement, clause
+  (i)'s derivation of the −1 factor from (n/ℓ) = −1, and the
+  exact ratio 1/2. The qualitative content (−1 in H_c(n), margin
+  positivity under factor conditions) is **Dahan's** (Paper I,
+  Proposition 4.9 and Theorem 2.9(a); Paper II, section 9.4(d)).
+- **Statement D — the shift-11 identity and the all-QR cap.** For
+  the all-QR class at shift 11, 5R = 4^k + 2*4^z*L_d, and the
+  sharp cap of **the all-QR class at shift 11** is **5/4** — the
+  value 5/4 is never stated here without that class qualifier: a
+  different, genuine-side sup of 5/4 at shift 11 exists in the
+  programme's corpus (its Cycle 7, a disjoint class). A cap < 1
+  for the all-QR class at shift 11 is therefore false; for
+  s >= 2 the ratio is <= 15/16. The companion negative at shifts
+  19, 23, 31 is the single s = 1 argument applied four times, not
+  four separate results. The Cycle 1027 to 1028 correction (15/16
+  was the s >= 2 subclass cap, a selection effect) is on the
+  record in the component.
+- **Statement E — the (OGF-PM2) family classification.** The
+  general s = 1 test over subgroup classes, and the decision of
+  all ten cap questions of the family: seven false, three true or
+  decided. The s = 1 shape and its R = 4^k/2 count occur in the
+  programme's Cycles 7–9 padding/sharpness families and are
+  credited there; the m = 1 prefactor obstruction is the
+  programme's WILD-61 (S1), credited at its exact scope. The
+  (31, |H_0| = 10) entry is labelled pattern-level and unrealised
+  among the exceptional rows.
+- **Statement F — the (19, |H_0| = 3) identity and cap; the
+  (19, {1}) constant.** For the order-3 subgroup class at shift
+  19, 3R = 4^k + 2*4^(z_f) and the ratio is <= 3/4. 19H3's class
+  {1, 7, 11} is **disjoint from the programme's Cycle 9 m = 3
+  stratum theorem** (different class, +1 side vs genuine, Z/3 vs
+  Z/6) — stated explicitly in the component. 19H1 (ratio
+  constantly 1/2 on the (19, {1}) class) is presented as a
+  **completeness item only**, not a standalone result.
+
+Every statement in Component 4 is pattern-level; every class
+member has (n/ℓ) = +1 where applicable; no cap, proved or
+disproved, certifies any prime; (N7+-REMAIN) remains open and
+untouched; and no claim about the Erdős–Straus conjecture itself
+is made.
+
 ## Package layout
 
 - CLAIM.md — the exact claimed statements, standalone.
@@ -125,3 +184,9 @@ expect, and reproduce the included results JSONs exactly.
   data/ (the two corroboration scripts and their results).
 - wild6/data/b5_data_reached.csv — the input table the
   shift7_lemmas corroboration scripts read by relative path.
+- bundle2/ — README.md (component description and scope),
+  MANIFEST.md (SHA-256 for the component's copied files, with
+  their sources), audit/ (the novelty audit for Statements C–F),
+  proofs/ (Statements C, D, F and the Statement E classification
+  record), data/ (the corroboration scripts and their results,
+  including the full 12,216-row measurement table).

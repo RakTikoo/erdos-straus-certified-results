@@ -24,7 +24,23 @@ remark term search missed), then the programme's own corpus,
 then the open web and arXiv; it is included in full at
 shift7_lemmas/NOVELTY_AUDIT.md, and its limits (including no
 MathSciNet or zbMATH search, and Vaughan 1970 not re-read in
-the original) are part of this verdict.
+the original) are part of this verdict. Component 4's four
+statements (C–F) carry the same graded verdict — not found in
+search, at the stated limits — from their own audit, run
+against the primary source text first (both Dahan papers over
+pdftotext extractions, targeted hit lists read in full
+context), then the programme's own corpus, then the open web
+and arXiv; it is included in full at
+bundle2/audit/NOVELTY_AUDIT_2.md, and its limits (including no
+MathSciNet or zbMATH search, and Vaughan 1970 not re-read in
+the original, with the category argument) are part of this
+verdict. Component 4's wording honours the audit's fences:
+Statement C as the generalisation of the programme's own
+instances with Dahan credited; Statement D's 5/4 always with
+its all-QR-class-at-shift-11 qualifier; Statement E's credits
+to the Cycles 7–9 families and to WILD-61 (S1); Statement F's
+19H3 disjointness from Cycle 9's m = 3 theorem stated, and
+19H1 presented as a completeness item only.
 
 That is the whole verdict. It is a statement about a search, not
 about the literature as a whole, and this package uses no stronger
@@ -82,5 +98,7 @@ match this graded verdict: the components are presented as a
 certified computational result at stated bounds (Component 1),
 as a decided instance of a named framework statement (Component 2),
 and as two pattern-level lemmas with their attribution to Dahan
-stated exactly (Component 3), with this file attached. Any stronger description, by anyone,
+stated exactly (Component 3), and as four subgroup-class
+pattern statements with their attributions and qualifiers
+stated exactly (Component 4), with this file attached. Any stronger description, by anyone,
 exceeds what the search supports.

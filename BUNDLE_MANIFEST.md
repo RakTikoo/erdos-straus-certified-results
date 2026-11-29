@@ -1,13 +1,30 @@
-# Bundle manifest — certified results package (v1.1.0)
+# Bundle manifest — certified results package (v1.2.0)
 
 SHA-256 and size for every file in this package except this manifest itself.
 
 | File | Bytes | SHA-256 |
 |---|---:|---|
-| CLAIM.md | 7723 | `16dd8420695fc986bcded22b89ec993ad99d2c92d6a5bbbae14e88b20ccbb903` |
-| NOVELTY.md | 4179 | `6d4d1142d445e67e68d63e037855a2d41da84704d06fb19416dff28acc45e496` |
-| README.md | 6291 | `f3d3fbfd5f3f3e3905e7e5442a834695d713a9cf60769309d65b28bcf2ca0955` |
-| SCOPE.md | 4350 | `0e83efc9f4db0c3ba1fcfa610be36d4aa79760f549de4976709dfc409a636ffd` |
+| CLAIM.md | 12012 | `32fdb7ebcb3eb87a383e961bdda43e3468e13845c971d5a0753ca46502deddfb` |
+| NOVELTY.md | 5242 | `45df1b1b03e10f9fb2b6b15e1d15492ee2da19db359a45a59789d0159b9291f5` |
+| README.md | 9937 | `9ea5b82e49050c87e6005c15c8725cd478b0935682f5c5ad9ed7b64058d789d8` |
+| SCOPE.md | 5895 | `8c40495c1b5fcac7a8277700f7008c69279c3067b458f5d2b90097493edb5920` |
+| bundle2/MANIFEST.md | 2829 | `a0dd71aa7796cc57c19b754a55f2c0cd502847a05d9dd7002229a73231b0f4ce` |
+| bundle2/README.md | 20851 | `a80dacd98aefa352ca2d469785c74a3b93ab32c7a0c3ca547b6422256f9f78ee` |
+| bundle2/audit/NOVELTY_AUDIT_2.md | 20796 | `a5e5424681ace80a97e56640d9f9614dfc54342880fe91e6f9b9c44d9f7d515a` |
+| bundle2/data/h3_check.py | 5759 | `8ac54ba99cfb9c3bdf6053828e0c4378d9209888f86593cb4d7b683e15f761ec` |
+| bundle2/data/h3_results.json | 240 | `84a4c3d73a50bd45c9f00981c116e3189761fa2eeea8c2051b8a23a5dceb53ea` |
+| bundle2/data/ogf_census.py | 9065 | `54e861e13112540208a45177b0ddc333aa0c4c5045f9979c06e0f5c24fe8a3ae` |
+| bundle2/data/ogf_results.json | 16664 | `eeb5c5d392f5e3eeed4acb0ec830a7c5dffc164938acd2ad0a0a4656dcab4f10` |
+| bundle2/data/ogfpm2.py | 11083 | `3dbe30fc1d03a49af75f138a2f4ab31288822f7719ce9168c6f7e363c45d0af9` |
+| bundle2/data/ogfpm2_results.json | 45702 | `6af7a6493c76b3a36a5cf8b5181d360c6c66a36fb3293207a52e92ec71b222e5` |
+| bundle2/data/ogfpm2_rows.json | 2337194 | `476edaddf6a880099000a5f2b64add18e99ebe0a195f9f663cea480afc1402a2` |
+| bundle2/data/qr11_check.py | 8459 | `769ff03ab2793e0d1527c01835521f776464ef3640fdd050ec307e5beff23d00` |
+| bundle2/data/qr11_results.json | 1031 | `b25951d5b9d9998b8dc46aff538243f745fce14b7b8f676b16acd76e976b73b0` |
+| bundle2/data/scope_check.py | 4708 | `34adaf0a806fb1dfacbe6a3b17ed574dedba4a49488cd6b3d1129c157ac0c1f5` |
+| bundle2/proofs/H3_H1_PROOF.md | 15958 | `cdb5c8d045613e48a047122ee9217da849bfed18052f09fbb2c88445878975b6` |
+| bundle2/proofs/OGF_PM1_PROOF.md | 9478 | `2e296e6ac81e134f5ba44fa599f01ff4e5622ee4440c12af6c04fb33f355dc21` |
+| bundle2/proofs/QR11_PROOF.md | 19071 | `303589e7cf05aa6bf69d19407ca96b66c871f5e2e6dd3c2f87d00a4aa2d777bd` |
+| bundle2/proofs/SMALL_SUBGROUP_SCOPING.md | 18204 | `d3212ce173242bf9a5c59f04df99b82426c30d8aa817143fd8892d17411c222b` |
 | extremal_set/certificates.json | 128186 | `bd1b0a59e9b2140f5a5b3db1d5a9bc2351a115cb32eea9a8d002bf255921c040` |
 | extremal_set/source_data/README_SOURCE_DATA.md | 2382 | `07bce777058291a1654c1229b2cfc494c219469a4db7ca7caf18a359498b78b7` |
 | extremal_set/source_data/control_193.json | 630 | `df55a27c3068d50a569926c5174fe79e9b7cbaca1980e82e0350b21994912f12` |
@@ -94,11 +111,13 @@ SHA-256 and size for every file in this package except this manifest itself.
 | sieve_beta/verify_witness.py | 4732 | `9710fb33c40e4b059bf8dcab035cc1bea719e61134204e4a4a11e14ed0f6b8ca` |
 | wild6/data/b5_data_reached.csv | 747538 | `a3419ca195e9cef25f1cf084dcd0941f39890f49c777a0d1e854670672306811` |
 
-Files listed: 89.
+Files listed: 106.
 
-Component-level manifest: shift7_lemmas/MANIFEST.md carries the SHA-256 of the
-shift-7 component's copied files together with their sources in the research
-programme's records; those hashes are unchanged by this release. The files
-README.md, CLAIM.md, SCOPE.md, NOVELTY.md and this manifest were updated in
-v1.1.0 to describe Component 3; all Component 1 and 2 files are unchanged
-from v1.0.0.
+Component-level manifests: shift7_lemmas/MANIFEST.md and bundle2/MANIFEST.md
+carry the SHA-256 of their components' copied files together with their
+sources in the research programme's records; those hashes are unchanged by
+this release. README.md, CLAIM.md, SCOPE.md, NOVELTY.md and this manifest
+were updated in v1.2.0 to describe Component 4; all Component 1, 2 and 3
+files are unchanged from v1.1.0 (the bundle2/README.md copy differs from
+its package original only in its layout list and re-run note, as the
+internal handoff note is not published).

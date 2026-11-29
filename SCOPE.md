@@ -81,6 +81,38 @@ Not covered:
   shift, or by another mechanism. It remains open.
 - The Erdős–Straus conjecture itself.
 
+## Component 4 — the subgroup-class pattern statements (bundle2/)
+
+Covered:
+- Statement C, (OGF-PM1): the ratio exactly 1/2 for the ±1 class
+  at every admissible shift, worded as the uniform
+  generalisation of the programme's own Cycle 9 (ℓ = 19) and
+  Cycle 11 (ℓ = 43) instances, with Dahan credited for the
+  qualitative −1 in H_c(n) / margin-positivity content.
+- Statement D: the shift-11 all-QR identity and the sharp cap
+  5/4 of the all-QR class at shift 11 (the value never appears
+  without that qualifier), the s >= 2 subclass cap 15/16, and
+  the single s = 1 companion argument at shifts 19, 23, 31.
+- Statement E: the s = 1 test and the ten-instance (OGF-PM2)
+  decision table, including the (31, |H_0| = 10) entry labelled
+  pattern-level and unrealised among the exceptional rows.
+- Statement F: the (19, |H_0| = 3) identity and cap 3/4, with
+  its disjointness from Cycle 9's m = 3 stratum theorem stated;
+  and 19H1, covered as a completeness item only.
+- The corroboration computations and their results files
+  (primes n = 1 (mod 24), n <= 1,521,937; the full 12,216-row
+  measurement table), re-runnable from the included scripts and
+  the included input table, with the input-path notes in
+  bundle2/README.md.
+
+Not covered:
+- Any individual prime. All four statements are pattern-level;
+  every class member has (n/ℓ) = +1 where applicable, and no
+  cap, proved or disproved, certifies any prime.
+- (N7+-REMAIN). It remains open and is untouched by this
+  component.
+- The Erdős–Straus conjecture itself.
+
 ## Whole package
 
 - The novelty status is graded, not absolute: see NOVELTY.md.

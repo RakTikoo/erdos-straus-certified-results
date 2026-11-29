@@ -133,6 +133,83 @@ budget-inadmissible for (n/7) = +1 primes; the open remainder
 (N7+-REMAIN) remains open; and neither claim is a claim about
 the Erdős–Straus conjecture itself.
 
+## Component 4 — the subgroup-class pattern statements (bundle2/)
+
+Definitions. For an admissible shift ℓ (a prime ℓ = 3 (mod 4))
+and a prime n = 1 (mod 24), let K_ℓ = (n + ℓ)/4, qs the distinct
+prime factors of K_ℓ, k = len(qs), c_g the subset-product counts
+of the residues of qs in (Z/ℓ)*, R = sum_g c_g^2, PhiS =
+(ℓ−1)R/4^k, and m = [G : H] the index of the subgroup the
+residues generate; the pattern ratio is PhiS/(2m). These
+quantities are this programme's own, built on the setup of
+Dahan's Paper II, Theorem 9.4. The subgroup H_c(n) is Dahan's
+definition (Paper I, section 4.2.2) and is not claimed here.
+Full statements and proofs are in bundle2/.
+
+CLAIM 4C ((OGF-PM1), worded as a generalisation). Let ℓ be an
+admissible shift and n prime, n = 1 (mod 24), with (n/ℓ) = −1
+and ℓ <= (ln n)^6. If every distinct prime factor of K_ℓ is
+= ±1 (mod ℓ), then at least one factor is = −1 (mod ℓ),
+m = (ℓ−1)/2, R = 4^k/2 exactly, and the ratio PhiS/(2m) is
+exactly 1/2. Claim 4C is the uniform generalisation of this
+programme's own earlier instances (Cycle 9, Theorem Z19-m, at
+ℓ = 19; Cycle 11, Theorem Z43-21, at ℓ = 43) and is claimed
+only as such: the new content is the all-ℓ statement, clause
+(i)'s derivation of the −1 factor from (n/ℓ) = −1, and the
+exact ratio 1/2 in the PhiS normalisation. The qualitative
+content — that −1 is in H_c(n), and margin positivity under
+factor conditions — is Dahan's (Paper I, Proposition 4.9 and
+Theorem 2.9(a); Paper II, section 9.4(d), including (155)(ii))
+and is NOT claimed here.
+
+CLAIM 4D (shift-11 identity; cap with its class qualifier). For
+any multiset of even elements of Z/10 (the log shape of an
+all-QR pattern at shift 11), with the notation of
+bundle2/README.md, 5R = 4^k + 2*4^z*L_d, and the sharp cap of
+the all-QR class at shift 11 is 5/4: the ratio is exactly 5/4
+iff s = 1; for s >= 2 the ratio is <= 15/16. The value 5/4 in
+this claim carries its all-QR-class-at-shift-11 qualifier
+essentially: a genuine-side sup of 5/4 at shift 11 (the
+programme's Cycle 7, a disjoint class) is a different statement.
+A cap < 1 for the all-QR class at shift 11 is false. The
+companion negative at shifts 19, 23, 31 is the single s = 1
+argument applied four times, not four separate results.
+Paper II, Theorem 9.4(b)'s Chebyshev orbit identity is named in
+the component as the primary-text relative of the filter
+evaluation.
+
+CLAIM 4E ((OGF-PM2) classification). The s = 1 test of
+bundle2/proofs/SMALL_SUBGROUP_SCOPING.md decides the cap
+question (ratio < 1 for every pattern of the class) for
+subgroup classes H_0 with h = |H_0| >= 4 at exactly h/4, and,
+with Claims 4D and 4F, all ten cap questions of the (OGF-PM2)
+family are decided: seven false, three true or decided, as
+tabled in bundle2/README.md. The s = 1 shape and its
+R = 4^k/2 count occur in the programme's Cycles 7–9
+padding/sharpness families and are credited there; the m = 1
+prefactor obstruction (via R <= 4^(k−1)) is the programme's
+WILD-61 (S1), credited at exactly that scope. The
+(31, |H_0| = 10) "cap false" entry is pattern-level: its
+killing shape is not realised among the exceptional rows.
+
+CLAIM 4F (shift-19 order-3 identity; and a completeness item).
+For a pattern at shift 19 whose residues lie in H_0 = {1, 7, 11},
+3R = 4^k + 2*4^(z_f) and the ratio is <= 3/4, with the equality
+characterisation in bundle2/README.md. 19H3's class is disjoint
+from the programme's Cycle 9 m = 3 stratum theorem (different
+class {1, 7, 11} vs the order-6 subgroup, +1 side vs genuine,
+Z/3 vs Z/6); neither decides the other. Separately, on the
+(19, {1}) class the ratio is constantly 1/2 (19H1); 19H1 is
+claimed as a completeness item of the classification only, not
+as a standalone result.
+
+CLAIM 4g (what Claims 4C–4F are not). All four are
+pattern-level statements at single shifts inside Dahan's
+framework. Every class member has (n/ℓ) = +1 where applicable.
+No cap, proved or disproved, certifies any prime.
+(N7+-REMAIN) remains open and untouched. None of the four is a
+claim about the Erdős–Straus conjecture itself.
+
 ## What is not claimed anywhere in this package
 
 - No solution, partial solution or progress claim for the
@@ -142,5 +219,8 @@ the Erdős–Straus conjecture itself.
   than (151, 5).
 - No statement about any individual prime from Component 3, and
   no resolution of (N7+-REMAIN).
+- No statement about any individual prime from Component 4, no
+  cap or identity there presented as certifying any prime, and
+  no resolution of (N7+-REMAIN) from Component 4 either.
 - No novelty, priority or exclusivity claim: see NOVELTY.md for the
   graded verdict and its search limits.
