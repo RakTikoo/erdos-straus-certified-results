@@ -367,7 +367,12 @@ ogfpm2_rows.json at the pilot-relative path
 file is `bundle2/data/ogfpm2_rows.json`; to re-run those two checks
 here, point their input path at the published copy (or run them
 from a directory where `cycle1027/ogfpm2/` resolves to
-`bundle2/data/`). The included results JSONs are the filed outputs
+`bundle2/data/`). Two scripts likewise write their output to a
+pilot-relative path (qr11_check.py to
+`cycle1028/qr11/qr11_results.json`, h3_check.py to
+`cycle1030/h3check/h3_results.json`): run them from a directory
+containing those folders, and compare the written file with the
+included results JSON. The included results JSONs are the filed outputs
 of the runs as executed in the pilot tree; the publishing process
 re-ran every script from this published tree and reproduced the
 included outputs (scope_check.py's output is the one reported in

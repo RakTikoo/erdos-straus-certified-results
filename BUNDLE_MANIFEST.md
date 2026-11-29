@@ -9,7 +9,7 @@ SHA-256 and size for every file in this package except this manifest itself.
 | README.md | 9937 | `9ea5b82e49050c87e6005c15c8725cd478b0935682f5c5ad9ed7b64058d789d8` |
 | SCOPE.md | 5895 | `8c40495c1b5fcac7a8277700f7008c69279c3067b458f5d2b90097493edb5920` |
 | bundle2/MANIFEST.md | 2829 | `a0dd71aa7796cc57c19b754a55f2c0cd502847a05d9dd7002229a73231b0f4ce` |
-| bundle2/README.md | 20851 | `a80dacd98aefa352ca2d469785c74a3b93ab32c7a0c3ca547b6422256f9f78ee` |
+| bundle2/README.md | 21136 | `3cfc224de15c74acde881dac21267b5661474181517f103f8225d4ec682ff756` |
 | bundle2/audit/NOVELTY_AUDIT_2.md | 20796 | `a5e5424681ace80a97e56640d9f9614dfc54342880fe91e6f9b9c44d9f7d515a` |
 | bundle2/data/h3_check.py | 5759 | `8ac54ba99cfb9c3bdf6053828e0c4378d9209888f86593cb4d7b683e15f761ec` |
 | bundle2/data/h3_results.json | 240 | `84a4c3d73a50bd45c9f00981c116e3189761fa2eeea8c2051b8a23a5dceb53ea` |
