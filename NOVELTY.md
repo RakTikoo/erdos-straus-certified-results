@@ -10,9 +10,21 @@
 In the literature search described below, no prior publication was
 found of (a) the certified H = 0 set of Component 1 as a certified
 set at the A = 7 bound with the stated profile values (in
-particular the value G(391393) = 3/16), or (b) a decision of the
+particular the value G(391393) = 3/16), (b) a decision of the
 SIEVE-beta(151, 5) instance of Component 2, whether by witness,
-by counting, or by machine-checked proof.
+by counting, or by machine-checked proof, or (c) either
+Component 3 statement: the quantitative NR-factor ratio cap at
+shift 7 (Statement A — its qualitative content is Dahan's and is
+credited to him, see CLAIM.md) or the all-QR identity
+3R = 4^k + 2*4^z with its cap (Statement B). Component 3's audit
+was run against the primary source text first (both Dahan
+papers, the p = 7 passages read entire, over pdftotext
+extractions — formula-dense passages could in principle hide a
+remark term search missed), then the programme's own corpus,
+then the open web and arXiv; it is included in full at
+shift7_lemmas/NOVELTY_AUDIT.md, and its limits (including no
+MathSciNet or zbMATH search, and Vaughan 1970 not re-read in
+the original) are part of this verdict.
 
 That is the whole verdict. It is a statement about a search, not
 about the literature as a whole, and this package uses no stronger
@@ -67,7 +79,8 @@ on the novelty grade.
 
 Every description of this package, in this package, is written to
 match this graded verdict: the components are presented as a
-certified computational result at stated bounds (Component 1) and
+certified computational result at stated bounds (Component 1),
 as a decided instance of a named framework statement (Component 2),
-with this file attached. Any stronger description, by anyone,
+and as two pattern-level lemmas with their attribution to Dahan
+stated exactly (Component 3), with this file attached. Any stronger description, by anyone,
 exceeds what the search supports.

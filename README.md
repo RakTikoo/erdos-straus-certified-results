@@ -1,11 +1,12 @@
-# Two certified computational results on Erdős–Straus-type statistics
+# Certified results on Erdős–Straus-type statistics
 
 > Disclosure: this work is AI-driven analysis submitted for independent
 > checking. Every number in this package can be reproduced from the
 > included code and data; nothing here requires trusting the prose.
 
-This package contains two independent, self-verifying computational
-components. The exact claims are stated in CLAIM.md (the comparator
+This package contains three independent, self-verifying
+components: two computational results (Components 1 and 2, v1.0.0)
+and two proved pattern-level lemmas (Component 3, added in v1.1.0). The exact claims are stated in CLAIM.md (the comparator
 file); SCOPE.md states what each component does and does not cover;
 NOVELTY.md gives the graded novelty verdict with its search limits.
 No claim about the Erdős–Straus conjecture itself is made anywhere
@@ -74,6 +75,38 @@ Component 2 is a decided instance of a framework statement. It is
 not progress on the Erdős–Straus conjecture itself, and the
 general statement SIEVE-beta(p, d) for d > 1 remains open.
 
+## Component 3 — shift-7 pattern-level lemmas (shift7_lemmas/)
+
+Two proved pattern-level lemmas about the shift p = 7 in Dahan's
+framework, with full proofs, corroboration computations, and a
+novelty audit (shift7_lemmas/README.md is the component's own
+description and scope statement):
+
+- **Statement A — the NR-factor ratio cap.** For a prime
+  n = 1 (mod 24) with (n/7) = +1 whose K_7 has a distinct prime
+  factor that is a non-residue mod 7, the pattern ratio satisfies
+  PhiS/(2m) <= 3/4. Attribution, stated exactly: the *qualitative*
+  content — a non-residue factor of K_7 makes shift 7 succeed and
+  forces the positivity of the framework's mu-tilde_7(-1) — is
+  **Dahan's** (Paper II, Theorem 2.9(b) and section 9.4(d)) and is
+  not claimed as new here; the contribution of this component is
+  only the *quantitative* ratio cap in the programme's PhiS
+  normalisation.
+- **Statement B — the all-QR identity and cap.** For any all-even
+  log pattern at shift 7, 3R = 4^k + 2*4^z, hence the ratio is
+  (1 + 2*4^(z-k))/m <= 3/4, with equality iff m = 2 and z = k - 1.
+  The all-QR class itself is Dahan's (Paper I, Theorem 4.15;
+  Paper II, Theorem 2.9(b)); the identity and the cap are the
+  contribution here.
+
+Both results are pattern-level: they certify nothing about any
+individual prime; shift 7 is budget-inadmissible for (n/7) = +1
+primes; the open remainder (N7+-REMAIN) remains open; and no claim
+about the Erdős–Straus conjecture itself is made. The
+corroboration scripts read one input table, included at
+wild6/data/b5_data_reached.csv at the relative path the scripts
+expect, and reproduce the included results JSONs exactly.
+
 ## Package layout
 
 - CLAIM.md — the exact claimed statements, standalone.
@@ -86,3 +119,9 @@ general statement SIEVE-beta(p, d) for d > 1 remains open.
 - sieve_beta/ — count_main.py, count_check.py, their outputs,
   verify_witness.py, and lean/ (statement file, proof file,
   README_LEAN.md).
+- shift7_lemmas/ — README.md (component description and scope),
+  MANIFEST.md (SHA-256 for the component's copied files, with
+  their sources), NOVELTY_AUDIT.md, proofs/ (the two proofs),
+  data/ (the two corroboration scripts and their results).
+- wild6/data/b5_data_reached.csv — the input table the
+  shift7_lemmas corroboration scripts read by relative path.

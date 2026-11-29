@@ -57,6 +57,30 @@ Not covered:
   wherever the component is described.
 - The counting value at any X other than 10^6.
 
+## Component 3 — the shift-7 pattern-level lemmas (shift7_lemmas/)
+
+Covered:
+- Statement A: the quantitative ratio cap PhiS/(2m) <= 3/4 for
+  primes n = 1 (mod 24) with (n/7) = +1 and an NR prime factor of
+  K_7, in the normalisation of CLAIM.md, proved in
+  shift7_lemmas/proofs/N7QR_PROOF.md. The qualitative NR-factor
+  content is Dahan's (Paper II, Theorem 2.9(b); section 9.4(d))
+  and is credited to him; it is not part of what this component
+  claims.
+- Statement B: the identity 3R = 4^k + 2*4^z for all-even log
+  patterns at shift 7 and its cap, proved in
+  shift7_lemmas/proofs/ALLQR_CAP_PROOF.md.
+- The corroboration computations and their results JSONs
+  (primes n = 1 (mod 24), n <= 1,521,937), re-runnable from the
+  included scripts and the included input table.
+
+Not covered:
+- Any individual prime. Both statements are pattern-level; shift
+  7 is budget-inadmissible for (n/7) = +1 primes.
+- (N7+-REMAIN): a certificate for all-QR primes at an admissible
+  shift, or by another mechanism. It remains open.
+- The Erdős–Straus conjecture itself.
+
 ## Whole package
 
 - The novelty status is graded, not absolute: see NOVELTY.md.

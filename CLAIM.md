@@ -92,6 +92,47 @@ research programme's internal files before the counting and Lean
 work packaged here; this component consolidates and machine-checks
 that instance, and makes no discovery claim for it.
 
+## Component 3 — the shift-7 pattern-level lemmas
+
+Definitions. For a prime n = 1 (mod 24), let K_7 = (n + 7)/4, let
+qs be the distinct prime factors of K_7, k = len(qs), let c_g be
+the subset-product counts of the residues of qs in (Z/7)*, and
+R = sum_g c_g^2. With PhiS = 6R/4^k and m = [G : H] the index of
+the subgroup the residues generate, the pattern ratio at shift 7
+is PhiS/(2m). These quantities are this programme's own, built on
+the setup of Dahan's Paper II, Theorem 9.4; Dahan's papers do not
+define them. Full statements and proofs are in shift7_lemmas/.
+
+CLAIM 3A (quantitative cap only). Let n be prime, n = 1 (mod 24),
+with (n/7) = +1. If K_7 has a distinct prime factor that is a
+non-residue mod 7, then PhiS/(2m) <= 3/4. The qualitative content
+behind this statement — a non-residue factor of K_7 makes shift 7
+succeed and forces mu-tilde_7(-1) > 0 — is Dahan's (Paper II,
+Theorem 2.9(b), contrapositive, and the section 9.4(d)
+sufficient-conditions passage) and is NOT claimed here; Claim 3A
+claims only the quantitative ratio cap in the normalisation
+above. Corroboration: over all 14,375 primes n = 1 (mod 24) with
+n <= 1,521,937, the 3,651 primes in the (n/7) = +1 NR-factor class
+have maximum ratio exactly 3/4, with 0 above 3/4
+(shift7_lemmas/data/n7qr_results.json).
+
+CLAIM 3B. Let e = (e_1, ..., e_k), k >= 1, be any multiset of
+even elements of Z/6 (the log shape of an all-QR shift-7 pattern),
+and z = #{i : e_i = 0}. Then 3R = 4^k + 2*4^z, hence the ratio
+(1 + 2*4^(z-k))/m <= 3/4, with equality iff m = 2 and z = k - 1.
+The all-QR class itself is Dahan's (Paper I, Theorem 4.15;
+Paper II, Theorem 2.9(b)); Claim 3B claims the identity and the
+cap. Corroboration: over the 3,481 all-QR primes n = 1 (mod 24)
+with n <= 1,521,937, the identity holds with 0 violations and
+m = 2 for all 3,481 (shift7_lemmas/data/allqr_results.json).
+
+CLAIM 3c (what Claims 3A and 3B are not). Both are pattern-level
+statements at a single shift inside Dahan's framework. They
+certify nothing about any individual prime; shift 7 is
+budget-inadmissible for (n/7) = +1 primes; the open remainder
+(N7+-REMAIN) remains open; and neither claim is a claim about
+the Erdős–Straus conjecture itself.
+
 ## What is not claimed anywhere in this package
 
 - No solution, partial solution or progress claim for the
@@ -99,5 +140,7 @@ that instance, and makes no discovery claim for it.
 - No statement about H(n) or G(n) for any prime outside Claim 1,
   and no statement about SIEVE-beta(p, d) for any (p, d) other
   than (151, 5).
+- No statement about any individual prime from Component 3, and
+  no resolution of (N7+-REMAIN).
 - No novelty, priority or exclusivity claim: see NOVELTY.md for the
   graded verdict and its search limits.
