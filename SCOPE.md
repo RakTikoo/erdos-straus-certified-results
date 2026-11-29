@@ -113,6 +113,41 @@ Not covered:
   component.
 - The Erdős–Straus conjecture itself.
 
+## Component 5 — the (DIV-OBL) catalogue and measurement record (bundle3/)
+
+Covered:
+- Item G: the (DIV-OBL) measurement over the B5 population
+  (primes n = 1 (mod 24), n <= 1,521,937; canonical c and the
+  sweep c in C59; the extension c in (59, 199] for the 7
+  holdouts only), the failure characterisation and the d1 > 1
+  item at OBSERVATION grade, and the 2521 consistency note at
+  qualitative strength only. The criterion measured is Lopez's
+  Type A via Dahan's Proposition 5.4(a) / Theorems 2.3 and 2.6,
+  credited in the component.
+- Tool note H: the (DIV-OBL-CHAIN) criterion as standard
+  zero-sum material (FOUND-IN-SECONDARY), presented as a tool
+  only, and its application bookkeeping labelled as data.
+- Item I: the Shape A family at its filed grid — per class a
+  direct application of Dahan's Theorem 2.3 to a forced divisor
+  — with the prototype class credited as classical, the
+  25-prime closure as a descriptive statement about the finite
+  population, and the density stated only as the exact partial
+  lower bound 7691/8640 among primes = 1 (mod 24).
+
+Not covered:
+- Any theorem about all primes, all c, or the divisor criterion
+  in general. Item G's characterisation is an observation at its
+  measured scope.
+- The family's full union density (not exactly computed), and
+  any completeness or maximality of the family beyond the filed
+  closure.
+- Any individual prime: nothing in this component certifies or
+  decertifies any prime; the 7 holdouts already have Theorem 2.3
+  witnesses on file.
+- (N7+-REMAIN). It remains open and is untouched by this
+  component.
+- The Erdős–Straus conjecture itself.
+
 ## Whole package
 
 - The novelty status is graded, not absolute: see NOVELTY.md.

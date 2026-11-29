@@ -1,13 +1,13 @@
-# Bundle manifest — certified results package (v1.2.0)
+# Bundle manifest — certified results package (v1.3.0)
 
 SHA-256 and size for every file in this package except this manifest itself.
 
 | File | Bytes | SHA-256 |
 |---|---:|---|
-| CLAIM.md | 12012 | `32fdb7ebcb3eb87a383e961bdda43e3468e13845c971d5a0753ca46502deddfb` |
-| NOVELTY.md | 5242 | `45df1b1b03e10f9fb2b6b15e1d15492ee2da19db359a45a59789d0159b9291f5` |
-| README.md | 9937 | `9ea5b82e49050c87e6005c15c8725cd478b0935682f5c5ad9ed7b64058d789d8` |
-| SCOPE.md | 5895 | `8c40495c1b5fcac7a8277700f7008c69279c3067b458f5d2b90097493edb5920` |
+| CLAIM.md | 16221 | `1f9a0e27a4ba432de8a8c68c6fa587e66c6db19b7b389cac4e60999381bbec17` |
+| NOVELTY.md | 6420 | `eb5a5df0c305d47842a64e846032a3440c14b38dc8c787b4cd11c505a2c4afde` |
+| README.md | 13992 | `82e9d838841b4f010529b0ce80482cd782b39c9a42382ddf9f0f2edffa4dc359` |
+| SCOPE.md | 7538 | `210f7b3b5c75d7c8327819939fa5aa8454816ed6886517eb9cfec56f3562cf97` |
 | bundle2/MANIFEST.md | 2829 | `a0dd71aa7796cc57c19b754a55f2c0cd502847a05d9dd7002229a73231b0f4ce` |
 | bundle2/README.md | 21136 | `3cfc224de15c74acde881dac21267b5661474181517f103f8225d4ec682ff756` |
 | bundle2/audit/NOVELTY_AUDIT_2.md | 20796 | `a5e5424681ace80a97e56640d9f9614dfc54342880fe91e6f9b9c44d9f7d515a` |
@@ -25,6 +25,38 @@ SHA-256 and size for every file in this package except this manifest itself.
 | bundle2/proofs/OGF_PM1_PROOF.md | 9478 | `2e296e6ac81e134f5ba44fa599f01ff4e5622ee4440c12af6c04fb33f355dc21` |
 | bundle2/proofs/QR11_PROOF.md | 19071 | `303589e7cf05aa6bf69d19407ca96b66c871f5e2e6dd3c2f87d00a4aa2d777bd` |
 | bundle2/proofs/SMALL_SUBGROUP_SCOPING.md | 18204 | `d3212ce173242bf9a5c59f04df99b82426c30d8aa817143fd8892d17411c222b` |
+| bundle3/MANIFEST.md | 5354 | `6ed83407bc94d29e7e519d0c52b90046af3232ab29181fb1c31581d7f77bfa8a` |
+| bundle3/README.md | 25715 | `b12c0e827745d0fb64f66f4f8c094dfdbb79e366f88f86f91fe48a069f6b2243` |
+| bundle3/audit/NOVELTY_AUDIT_3.md | 36574 | `b84f4f473cd2be785ac275adce19a94c4f52da94732e25b713878f41862afa09` |
+| bundle3/data/canonical_rows.csv | 581722 | `903a063ce22426b9a328bcd8d8337cdcc20d101fcc8d205dd2be828652dff67e` |
+| bundle3/data/chain_exercise.py | 14058 | `9a7177307e8c5818854389f9a6cc58010475da333292437ab337dcad41288d48` |
+| bundle3/data/chain_results.json | 57524 | `639b8120e35d96b04438a4987ce27591100cf8008a0cc326ad9ce72f7b4df742` |
+| bundle3/data/classes.csv | 273921 | `13accc4ec00470319a54dc041ff282af09aacbc0995a57650d37911476b726a9` |
+| bundle3/data/closure.py | 20178 | `29f989259ab4faaebc00170c0853c64a4c09d4a57f9d4d155c9ebfdc4fe09a7b` |
+| bundle3/data/closure_results.json | 48618 | `d57e00644fa9d55669baf8dcabef52d28d5c27869821d235aa872be134bafbea` |
+| bundle3/data/closure_rows.csv | 4570 | `2a4a05876c12a5b2402e38ba25f77fbb4764f307dc2e4c128f8614e3f87af527` |
+| bundle3/data/density.py | 5232 | `3e200498796f121a9b654d94bc4c7db10d7ad89caf45dd401e53d835ff086db4` |
+| bundle3/data/density_results.json | 1292 | `a73c26192341df94dcbe9847f9ed0107356e91414cced7f002e807f10c353591` |
+| bundle3/data/divobl.py | 11670 | `21da757bad22c4b6ecf396ec3ef07e8d6267c62b5ef818dce6812a59b310d989` |
+| bundle3/data/divobl_results.json | 2304 | `b639592498081f491aad4d250cf7799375e75270625b12147ddff1ca8c9a9e0c` |
+| bundle3/data/ext_rows.csv | 8200 | `99922ca9e48a8d44d3764198bc1f7126a28d5bd3f87da583be5da2cd4b302ec6` |
+| bundle3/data/failures.json | 48168 | `34bea927a9999034c3ac1fa54af478f0bdfa2f5dd46df57b0a2bb57d5ed64789` |
+| bundle3/data/new_passes.csv | 4590 | `8c65cdf5caa2822be45db082565fef034343da4a37f6adc7c65769d8af59c3e2` |
+| bundle3/data/pairs_b.json | 11978 | `f60fe104cc87d5a5e60ca36f2526a250728e26f149b2369ac45f7434ae5e10dc` |
+| bundle3/data/passes.csv | 1541466 | `a2f8eecf882d01c32b2fe796485d3022489e537ac8f7848ce84852317cf636ad` |
+| bundle3/data/seven_ext.py | 14579 | `dce55f996b59e1f2b87b0412abeb10b71fddf724fc587d6031e56f0a45e98b04` |
+| bundle3/data/seven_results.json | 11778 | `64c8d967308d97c665718376df5cac2286978baad5fc755671f1107f0ad9151f` |
+| bundle3/data/shapea.py | 11310 | `90454c2e8ed5d5f28a92166b35b0ad138e23276d53d34228248e7f90d270590f` |
+| bundle3/data/shapea_results.json | 10791968 | `58504c3bb14a3e9f80af43d87ce52e8302b22d9368f78827be90845e1319302f` |
+| bundle3/data/sweep_rows.csv | 995428 | `04f6f6cf2390aeec6121b3060505e59c66e074ad95895d79e04609b7697a29bc` |
+| bundle3/proofs-and-records/CHAIN_PROOF.md | 16690 | `a20e761c43341f943fba6584a5e1c2ddc441b57ed374d6eb151c743e6d1528cc` |
+| bundle3/proofs-and-records/CLOSURE_VERIFICATIONS.md | 10084 | `58f8e9c2a8fbb0e29544c6662e961f340624d2ce95e2221eb998aa4b7000be6c` |
+| bundle3/proofs-and-records/DIVOBL_EXTENSION_C1039.md | 13961 | `cfe14641f409ea84140c54a715c6a77d961d5d711cf74c5b2f31e41e22d18856` |
+| bundle3/proofs-and-records/DIVOBL_LINE_STATE.md | 8375 | `092021ce716a8d0b72cd41c9fb3daddc01b6719955bd844ee0760536795e380e` |
+| bundle3/proofs-and-records/DIVOBL_MEASUREMENT_C1037.md | 9559 | `e606954374b6c4442b5cfbf5b558c010367447d267264ddb47c891230bcdf019` |
+| bundle3/proofs-and-records/SHAPE_A_VERIFICATIONS.md | 10086 | `78f146a15b10e6f89b1c81f81642e3cc6942d931deca94f4327092db2cf43bd0` |
+| bundle3/proofs-and-records/UNIFORM_CLASS_SCOPING.md | 12750 | `b0067baa979e82ad073f7b30fc5a92dbeaa18f70298f48d9b7fab254fa08b825` |
+| bundle3/proofs-and-records/UNION_DENSITY_SCOPING.md | 6559 | `64ad1cc116e5027a321cac19c41f81810bcac4a60e9d64b8dc76f3d331666569` |
 | extremal_set/certificates.json | 128186 | `bd1b0a59e9b2140f5a5b3db1d5a9bc2351a115cb32eea9a8d002bf255921c040` |
 | extremal_set/source_data/README_SOURCE_DATA.md | 2382 | `07bce777058291a1654c1229b2cfc494c219469a4db7ca7caf18a359498b78b7` |
 | extremal_set/source_data/control_193.json | 630 | `df55a27c3068d50a569926c5174fe79e9b7cbaca1980e82e0350b21994912f12` |
@@ -111,13 +143,13 @@ SHA-256 and size for every file in this package except this manifest itself.
 | sieve_beta/verify_witness.py | 4732 | `9710fb33c40e4b059bf8dcab035cc1bea719e61134204e4a4a11e14ed0f6b8ca` |
 | wild6/data/b5_data_reached.csv | 747538 | `a3419ca195e9cef25f1cf084dcd0941f39890f49c777a0d1e854670672306811` |
 
-Files listed: 106.
+Files listed: 138.
 
-Component-level manifests: shift7_lemmas/MANIFEST.md and bundle2/MANIFEST.md
-carry the SHA-256 of their components' copied files together with their
-sources in the research programme's records; those hashes are unchanged by
-this release. README.md, CLAIM.md, SCOPE.md, NOVELTY.md and this manifest
-were updated in v1.2.0 to describe Component 4; all Component 1, 2 and 3
-files are unchanged from v1.1.0 (the bundle2/README.md copy differs from
-its package original only in its layout list and re-run note, as the
+Component-level manifests: shift7_lemmas/MANIFEST.md, bundle2/MANIFEST.md and
+bundle3/MANIFEST.md carry the SHA-256 of their components' copied files
+together with their sources in the research programme's records; those hashes
+are unchanged by this release. README.md, CLAIM.md, SCOPE.md, NOVELTY.md and
+this manifest were updated in v1.3.0 to describe Component 5; all Component 1,
+2, 3 and 4 files are unchanged from v1.2.0 (the bundle3/README.md copy differs
+from its package original only in its layout list and re-run note, as the
 internal handoff note is not published).

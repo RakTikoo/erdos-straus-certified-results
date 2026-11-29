@@ -1,0 +1,3250 @@
+{
+ "controls": {
+  "C0": "PASS",
+  "C1": "PASS",
+  "C2": "PASS",
+  "C4": "PASS",
+  "C5": "PASS",
+  "C6": "PASS"
+ },
+ "c1_pairs_checked": 78,
+ "c2_sample_size": 150,
+ "c6_moduli_checked": 2150,
+ "n_obligations": 69,
+ "n_box_passes": 69,
+ "n_voided": 0,
+ "n_surviving_classes": 69,
+ "n_distinct_classes": 69,
+ "n_distinct_sets": 67,
+ "closed_primes": {
+  "118801": [
+   [
+    59,
+    1,
+    33960
+   ]
+  ],
+  "219409": [
+   [
+    31,
+    1,
+    65832
+   ],
+   [
+    59,
+    1,
+    438936
+   ]
+  ],
+  "430081": [
+   [
+    11,
+    1,
+    66168
+   ],
+   [
+    47,
+    1,
+    215064
+   ],
+   [
+    51,
+    2,
+    229704
+   ]
+  ],
+  "529489": [
+   [
+    51,
+    1,
+    288840
+   ]
+  ],
+  "539449": [
+   [
+    23,
+    1,
+    269736
+   ],
+   [
+    35,
+    2,
+    563640
+   ]
+  ],
+  "583801": [
+   [
+    23,
+    1,
+    291912
+   ],
+   [
+    31,
+    2,
+    2360712
+   ],
+   [
+    59,
+    1,
+    1167720
+   ]
+  ],
+  "619921": [
+   [
+    11,
+    2,
+    717816
+   ],
+   [
+    19,
+    2,
+    316920
+   ]
+  ],
+  "706729": [
+   [
+    31,
+    1,
+    424056
+   ]
+  ],
+  "800209": [
+   [
+    19,
+    1,
+    369336
+   ],
+   [
+    31,
+    1,
+    171480
+   ]
+  ],
+  "878089": [
+   [
+    47,
+    1,
+    878136
+   ]
+  ],
+  "924361": [
+   [
+    23,
+    1,
+    231096
+   ],
+   [
+    31,
+    1,
+    396168
+   ]
+  ],
+  "972721": [
+   [
+    59,
+    1,
+    1945560
+   ]
+  ],
+  "1016929": [
+   [
+    11,
+    1,
+    23928
+   ],
+   [
+    11,
+    2,
+    263208
+   ],
+   [
+    19,
+    1,
+    62904
+   ]
+  ],
+  "1047841": [
+   [
+    11,
+    1,
+    161208
+   ],
+   [
+    19,
+    1,
+    51960
+   ],
+   [
+    47,
+    1,
+    174648
+   ]
+  ],
+  "1071841": [
+   [
+    47,
+    1,
+    6576
+   ],
+   [
+    47,
+    2,
+    367728
+   ],
+   [
+    51,
+    2,
+    572424
+   ],
+   [
+    59,
+    1,
+    714600
+   ]
+  ],
+  "1102921": [
+   [
+    39,
+    1,
+    97320
+   ],
+   [
+    39,
+    2,
+    1265160
+   ]
+  ],
+  "1282009": [
+   [
+    35,
+    1,
+    134952
+   ]
+  ],
+  "1450849": [
+   [
+    59,
+    1,
+    23592
+   ]
+  ],
+  "2521": [
+   [
+    87,
+    2,
+    696
+   ]
+  ],
+  "21841": [
+   [
+    67,
+    2,
+    1608
+   ],
+   [
+    135,
+    1,
+    1608
+   ],
+   [
+    163,
+    2,
+    3912
+   ]
+  ],
+  "436801": [
+   [
+    83,
+    1,
+    124824
+   ],
+   [
+    95,
+    2,
+    6840
+   ],
+   [
+    111,
+    1,
+    3984
+   ],
+   [
+    111,
+    2,
+    584304
+   ],
+   [
+    131,
+    2,
+    499896
+   ],
+   [
+    151,
+    2,
+    699432
+   ],
+   [
+    167,
+    2,
+    476952
+   ],
+   [
+    191,
+    1,
+    109248
+   ],
+   [
+    191,
+    2,
+    36672
+   ],
+   [
+    199,
+    1,
+    1311000
+   ]
+  ],
+  "496609": [
+   [
+    63,
+    1,
+    21912
+   ],
+   [
+    63,
+    2,
+    41832
+   ],
+   [
+    83,
+    2,
+    41832
+   ],
+   [
+    107,
+    1,
+    1704
+   ],
+   [
+    111,
+    1,
+    21288
+   ],
+   [
+    111,
+    2,
+    4440
+   ],
+   [
+    131,
+    1,
+    993480
+   ],
+   [
+    143,
+    1,
+    6288
+   ],
+   [
+    143,
+    2,
+    542256
+   ]
+  ],
+  "695689": [
+   [
+    71,
+    1,
+    3120
+   ],
+   [
+    71,
+    2,
+    759984
+   ],
+   [
+    111,
+    1,
+    42600
+   ],
+   [
+    143,
+    2,
+    3432
+   ]
+  ],
+  "944329": [
+   [
+    143,
+    1,
+    16008
+   ],
+   [
+    167,
+    1,
+    67464
+   ]
+  ],
+  "1430641": [
+   [
+    71,
+    2,
+    5112
+   ],
+   [
+    103,
+    2,
+    71688
+   ],
+   [
+    159,
+    1,
+    85848
+   ],
+   [
+    187,
+    1,
+    8952
+   ],
+   [
+    195,
+    2,
+    1636440
+   ]
+  ]
+ },
+ "remaining_primes": [],
+ "obligations": [
+  {
+   "p": 118801,
+   "exceptional": 1,
+   "c": 59,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 29715,
+   "D": 1415,
+   "modulus": 33960,
+   "residues": [
+    16921
+   ],
+   "forced": 4245,
+   "target": 58,
+   "box_pass": true,
+   "witness": 1415
+  },
+  {
+   "p": 219409,
+   "exceptional": 1,
+   "c": 31,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 54860,
+   "D": 5486,
+   "modulus": 65832,
+   "residues": [
+    21913
+   ],
+   "forced": 5486,
+   "target": 30,
+   "box_pass": true,
+   "witness": 5486
+  },
+  {
+   "p": 219409,
+   "exceptional": 1,
+   "c": 59,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 54867,
+   "D": 18289,
+   "modulus": 438936,
+   "residues": [
+    219409
+   ],
+   "forced": 54867,
+   "target": 58,
+   "box_pass": true,
+   "witness": 18289
+  },
+  {
+   "p": 430081,
+   "exceptional": 1,
+   "c": 11,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 107523,
+   "D": 8271,
+   "modulus": 66168,
+   "residues": [
+    33073
+   ],
+   "forced": 8271,
+   "target": 10,
+   "box_pass": true,
+   "witness": 8271
+  },
+  {
+   "p": 430081,
+   "exceptional": 1,
+   "c": 47,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 107532,
+   "D": 26883,
+   "modulus": 215064,
+   "residues": [
+    215017
+   ],
+   "forced": 53766,
+   "target": 46,
+   "box_pass": true,
+   "witness": 26883
+  },
+  {
+   "p": 430081,
+   "exceptional": 1,
+   "c": 51,
+   "branch": 2,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 107533,
+   "D": 563,
+   "modulus": 229704,
+   "residues": [
+    200377
+   ],
+   "forced": 563,
+   "target": 2,
+   "box_pass": true,
+   "witness": 563
+  },
+  {
+   "p": 529489,
+   "exceptional": 1,
+   "c": 51,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 132385,
+   "D": 12035,
+   "modulus": 288840,
+   "residues": [
+    240649
+   ],
+   "forced": 12035,
+   "target": 50,
+   "box_pass": true,
+   "witness": 12035
+  },
+  {
+   "p": 539449,
+   "exceptional": 1,
+   "c": 23,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 134868,
+   "D": 33717,
+   "modulus": 269736,
+   "residues": [
+    269713
+   ],
+   "forced": 67434,
+   "target": 22,
+   "box_pass": true,
+   "witness": 33717
+  },
+  {
+   "p": 539449,
+   "exceptional": 1,
+   "c": 35,
+   "branch": 2,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 134871,
+   "D": 671,
+   "modulus": 563640,
+   "residues": [
+    539449
+   ],
+   "forced": 2013,
+   "target": 6,
+   "box_pass": true,
+   "witness": 671
+  },
+  {
+   "p": 583801,
+   "exceptional": 1,
+   "c": 23,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 145956,
+   "D": 72978,
+   "modulus": 291912,
+   "residues": [
+    291889
+   ],
+   "forced": 72978,
+   "target": 22,
+   "box_pass": true,
+   "witness": 72978
+  },
+  {
+   "p": 583801,
+   "exceptional": 1,
+   "c": 31,
+   "branch": 2,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 145958,
+   "D": 6346,
+   "modulus": 2360712,
+   "residues": [
+    583801
+   ],
+   "forced": 6346,
+   "target": 22,
+   "box_pass": true,
+   "witness": 6346
+  },
+  {
+   "p": 583801,
+   "exceptional": 1,
+   "c": 59,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 145965,
+   "D": 145965,
+   "modulus": 1167720,
+   "residues": [
+    583801
+   ],
+   "forced": 145965,
+   "target": 58,
+   "box_pass": true,
+   "witness": 145965
+  },
+  {
+   "p": 619921,
+   "exceptional": 1,
+   "c": 11,
+   "branch": 2,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 154983,
+   "D": 8157,
+   "modulus": 717816,
+   "residues": [
+    619921
+   ],
+   "forced": 8157,
+   "target": 6,
+   "box_pass": true,
+   "witness": 8157
+  },
+  {
+   "p": 619921,
+   "exceptional": 1,
+   "c": 19,
+   "branch": 2,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 154985,
+   "D": 695,
+   "modulus": 316920,
+   "residues": [
+    303001
+   ],
+   "forced": 695,
+   "target": 11,
+   "box_pass": true,
+   "witness": 695
+  },
+  {
+   "p": 706729,
+   "exceptional": 1,
+   "c": 31,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 176690,
+   "D": 17669,
+   "modulus": 424056,
+   "residues": [
+    282673
+   ],
+   "forced": 35338,
+   "target": 30,
+   "box_pass": true,
+   "witness": 17669
+  },
+  {
+   "p": 800209,
+   "exceptional": 0,
+   "c": 19,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 200057,
+   "D": 15389,
+   "modulus": 369336,
+   "residues": [
+    61537
+   ],
+   "forced": 15389,
+   "target": 18,
+   "box_pass": true,
+   "witness": 15389
+  },
+  {
+   "p": 800209,
+   "exceptional": 0,
+   "c": 31,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 200060,
+   "D": 14290,
+   "modulus": 171480,
+   "residues": [
+    114289
+   ],
+   "forced": 14290,
+   "target": 30,
+   "box_pass": true,
+   "witness": 14290
+  },
+  {
+   "p": 878089,
+   "exceptional": 1,
+   "c": 47,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 219534,
+   "D": 73178,
+   "modulus": 878136,
+   "residues": [
+    878089
+   ],
+   "forced": 219534,
+   "target": 46,
+   "box_pass": true,
+   "witness": 73178
+  },
+  {
+   "p": 924361,
+   "exceptional": 0,
+   "c": 23,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 231096,
+   "D": 28887,
+   "modulus": 231096,
+   "residues": [
+    231073
+   ],
+   "forced": 57774,
+   "target": 22,
+   "box_pass": true,
+   "witness": 28887
+  },
+  {
+   "p": 924361,
+   "exceptional": 0,
+   "c": 31,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 231098,
+   "D": 33014,
+   "modulus": 396168,
+   "residues": [
+    132025
+   ],
+   "forced": 33014,
+   "target": 30,
+   "box_pass": true,
+   "witness": 33014
+  },
+  {
+   "p": 972721,
+   "exceptional": 0,
+   "c": 59,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 243195,
+   "D": 81065,
+   "modulus": 1945560,
+   "residues": [
+    972721
+   ],
+   "forced": 243195,
+   "target": 58,
+   "box_pass": true,
+   "witness": 81065
+  },
+  {
+   "p": 1016929,
+   "exceptional": 1,
+   "c": 11,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 254235,
+   "D": 2991,
+   "modulus": 23928,
+   "residues": [
+    11953
+   ],
+   "forced": 2991,
+   "target": 10,
+   "box_pass": true,
+   "witness": 2991
+  },
+  {
+   "p": 1016929,
+   "exceptional": 1,
+   "c": 11,
+   "branch": 2,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 254235,
+   "D": 2991,
+   "modulus": 263208,
+   "residues": [
+    227305
+   ],
+   "forced": 2991,
+   "target": 10,
+   "box_pass": true,
+   "witness": 2991
+  },
+  {
+   "p": 1016929,
+   "exceptional": 1,
+   "c": 19,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 254237,
+   "D": 2621,
+   "modulus": 62904,
+   "residues": [
+    10465
+   ],
+   "forced": 2621,
+   "target": 18,
+   "box_pass": true,
+   "witness": 2621
+  },
+  {
+   "p": 1047841,
+   "exceptional": 1,
+   "c": 11,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 261963,
+   "D": 20151,
+   "modulus": 161208,
+   "residues": [
+    80593
+   ],
+   "forced": 20151,
+   "target": 10,
+   "box_pass": true,
+   "witness": 20151
+  },
+  {
+   "p": 1047841,
+   "exceptional": 1,
+   "c": 19,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 261965,
+   "D": 2165,
+   "modulus": 51960,
+   "residues": [
+    8641
+   ],
+   "forced": 2165,
+   "target": 18,
+   "box_pass": true,
+   "witness": 2165
+  },
+  {
+   "p": 1047841,
+   "exceptional": 1,
+   "c": 47,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 261972,
+   "D": 43662,
+   "modulus": 174648,
+   "residues": [
+    174601
+   ],
+   "forced": 43662,
+   "target": 46,
+   "box_pass": true,
+   "witness": 43662
+  },
+  {
+   "p": 1071841,
+   "exceptional": 1,
+   "c": 47,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 267972,
+   "D": 1644,
+   "modulus": 6576,
+   "residues": [
+    6529
+   ],
+   "forced": 1644,
+   "target": 46,
+   "box_pass": true,
+   "witness": 1644
+  },
+  {
+   "p": 1071841,
+   "exceptional": 1,
+   "c": 47,
+   "branch": 2,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 267972,
+   "D": 652,
+   "modulus": 367728,
+   "residues": [
+    336385
+   ],
+   "forced": 1956,
+   "target": 41,
+   "box_pass": true,
+   "witness": 652
+  },
+  {
+   "p": 1071841,
+   "exceptional": 1,
+   "c": 51,
+   "branch": 2,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 267973,
+   "D": 1403,
+   "modulus": 572424,
+   "residues": [
+    499417
+   ],
+   "forced": 1403,
+   "target": 26,
+   "box_pass": true,
+   "witness": 1403
+  },
+  {
+   "p": 1071841,
+   "exceptional": 1,
+   "c": 59,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 267975,
+   "D": 89325,
+   "modulus": 714600,
+   "residues": [
+    357241
+   ],
+   "forced": 89325,
+   "target": 58,
+   "box_pass": true,
+   "witness": 89325
+  },
+  {
+   "p": 1102921,
+   "exceptional": 1,
+   "c": 39,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 275740,
+   "D": 4055,
+   "modulus": 97320,
+   "residues": [
+    32401
+   ],
+   "forced": 8110,
+   "target": 38,
+   "box_pass": true,
+   "witness": 4055
+  },
+  {
+   "p": 1102921,
+   "exceptional": 1,
+   "c": 39,
+   "branch": 2,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 275740,
+   "D": 4055,
+   "modulus": 1265160,
+   "residues": [
+    1102921
+   ],
+   "forced": 8110,
+   "target": 38,
+   "box_pass": true,
+   "witness": 4055
+  },
+  {
+   "p": 1282009,
+   "exceptional": 1,
+   "c": 35,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 320511,
+   "D": 16869,
+   "modulus": 134952,
+   "residues": [
+    67441
+   ],
+   "forced": 16869,
+   "target": 34,
+   "box_pass": true,
+   "witness": 16869
+  },
+  {
+   "p": 1450849,
+   "exceptional": 1,
+   "c": 59,
+   "branch": 1,
+   "source": "sweep",
+   "filed_witness": null,
+   "K": 362727,
+   "D": 2949,
+   "modulus": 23592,
+   "residues": [
+    11737
+   ],
+   "forced": 2949,
+   "target": 58,
+   "box_pass": true,
+   "witness": 2949
+  },
+  {
+   "p": 2521,
+   "exceptional": 1,
+   "c": 87,
+   "branch": 2,
+   "source": "ext",
+   "filed_witness": 2,
+   "K": 652,
+   "D": 2,
+   "modulus": 696,
+   "residues": [
+    433
+   ],
+   "forced": 2,
+   "target": 2,
+   "box_pass": true,
+   "witness": 2
+  },
+  {
+   "p": 21841,
+   "exceptional": 1,
+   "c": 67,
+   "branch": 2,
+   "source": "ext",
+   "filed_witness": 1,
+   "K": 5477,
+   "D": 1,
+   "modulus": 1608,
+   "residues": [
+    937
+   ],
+   "forced": 1,
+   "target": 1,
+   "box_pass": true,
+   "witness": 1
+  },
+  {
+   "p": 21841,
+   "exceptional": 1,
+   "c": 135,
+   "branch": 1,
+   "source": "ext",
+   "filed_witness": 134,
+   "K": 5494,
+   "D": 134,
+   "modulus": 1608,
+   "residues": [
+    937
+   ],
+   "forced": 134,
+   "target": 134,
+   "box_pass": true,
+   "witness": 134
+  },
+  {
+   "p": 21841,
+   "exceptional": 1,
+   "c": 163,
+   "branch": 2,
+   "source": "ext",
+   "filed_witness": 1,
+   "K": 5501,
+   "D": 1,
+   "modulus": 3912,
+   "residues": [
+    2281
+   ],
+   "forced": 1,
+   "target": 1,
+   "box_pass": true,
+   "witness": 1
+  },
+  {
+   "p": 436801,
+   "exceptional": 1,
+   "c": 83,
+   "branch": 1,
+   "source": "ext",
+   "filed_witness": 15603,
+   "K": 109221,
+   "D": 15603,
+   "modulus": 124824,
+   "residues": [
+    62329
+   ],
+   "forced": 15603,
+   "target": 82,
+   "box_pass": true,
+   "witness": 15603
+  },
+  {
+   "p": 436801,
+   "exceptional": 1,
+   "c": 95,
+   "branch": 2,
+   "source": "ext",
+   "filed_witness": 9,
+   "K": 109224,
+   "D": 9,
+   "modulus": 6840,
+   "residues": [
+    5881
+   ],
+   "forced": 18,
+   "target": 9,
+   "box_pass": true,
+   "witness": 9
+  },
+  {
+   "p": 436801,
+   "exceptional": 1,
+   "c": 111,
+   "branch": 1,
+   "source": "ext",
+   "filed_witness": 332,
+   "K": 109228,
+   "D": 332,
+   "modulus": 3984,
+   "residues": [
+    2545
+   ],
+   "forced": 332,
+   "target": 110,
+   "box_pass": true,
+   "witness": 332
+  },
+  {
+   "p": 436801,
+   "exceptional": 1,
+   "c": 111,
+   "branch": 2,
+   "source": "ext",
+   "filed_witness": 1316,
+   "K": 109228,
+   "D": 1316,
+   "modulus": 584304,
+   "residues": [
+    436801
+   ],
+   "forced": 1316,
+   "target": 95,
+   "box_pass": true,
+   "witness": 1316
+  },
+  {
+   "p": 436801,
+   "exceptional": 1,
+   "c": 131,
+   "branch": 2,
+   "source": "ext",
+   "filed_witness": 477,
+   "K": 109233,
+   "D": 477,
+   "modulus": 499896,
+   "residues": [
+    436801
+   ],
+   "forced": 477,
+   "target": 84,
+   "box_pass": true,
+   "witness": 477
+  },
+  {
+   "p": 436801,
+   "exceptional": 1,
+   "c": 151,
+   "branch": 2,
+   "source": "ext",
+   "filed_witness": 193,
+   "K": 109238,
+   "D": 193,
+   "modulus": 699432,
+   "residues": [
+    436801
+   ],
+   "forced": 386,
+   "target": 42,
+   "box_pass": true,
+   "witness": 193
+  },
+  {
+   "p": 436801,
+   "exceptional": 1,
+   "c": 167,
+   "branch": 2,
+   "source": "ext",
+   "filed_witness": 238,
+   "K": 109242,
+   "D": 238,
+   "modulus": 476952,
+   "residues": [
+    436801
+   ],
+   "forced": 714,
+   "target": 71,
+   "box_pass": true,
+   "witness": 238
+  },
+  {
+   "p": 436801,
+   "exceptional": 1,
+   "c": 191,
+   "branch": 1,
+   "source": "ext",
+   "filed_witness": 27312,
+   "K": 109248,
+   "D": 27312,
+   "modulus": 109248,
+   "residues": [
+    109057
+   ],
+   "forced": 27312,
+   "target": 190,
+   "box_pass": true,
+   "witness": 27312
+  },
+  {
+   "p": 436801,
+   "exceptional": 1,
+   "c": 191,
+   "branch": 2,
+   "source": "ext",
+   "filed_witness": 16,
+   "K": 109248,
+   "D": 16,
+   "modulus": 36672,
+   "residues": [
+    33409
+   ],
+   "forced": 48,
+   "target": 16,
+   "box_pass": true,
+   "witness": 16
+  },
+  {
+   "p": 436801,
+   "exceptional": 1,
+   "c": 199,
+   "branch": 1,
+   "source": "ext",
+   "filed_witness": 109250,
+   "K": 109250,
+   "D": 109250,
+   "modulus": 1311000,
+   "residues": [
+    436801
+   ],
+   "forced": 109250,
+   "target": 198,
+   "box_pass": true,
+   "witness": 109250
+  },
+  {
+   "p": 496609,
+   "exceptional": 1,
+   "c": 63,
+   "branch": 1,
+   "source": "ext",
+   "filed_witness": 1826,
+   "K": 124168,
+   "D": 1826,
+   "modulus": 21912,
+   "residues": [
+    14545
+   ],
+   "forced": 1826,
+   "target": 62,
+   "box_pass": true,
+   "witness": 1826
+  },
+  {
+   "p": 496609,
+   "exceptional": 1,
+   "c": 63,
+   "branch": 2,
+   "source": "ext",
+   "filed_witness": 83,
+   "K": 124168,
+   "D": 83,
+   "modulus": 41832,
+   "residues": [
+    36457
+   ],
+   "forced": 166,
+   "target": 20,
+   "box_pass": true,
+   "witness": 83
+  },
+  {
+   "p": 496609,
+   "exceptional": 1,
+   "c": 83,
+   "branch": 2,
+   "source": "ext",
+   "filed_witness": 63,
+   "K": 124173,
+   "D": 63,
+   "modulus": 41832,
+   "residues": [
+    36457
+   ],
+   "forced": 63,
+   "target": 63,
+   "box_pass": true,
+   "witness": 63
+  },
+  {
+   "p": 496609,
+   "exceptional": 1,
+   "c": 107,
+   "branch": 1,
+   "source": "ext",
+   "filed_witness": 213,
+   "K": 124179,
+   "D": 213,
+   "modulus": 1704,
+   "residues": [
+    745
+   ],
+   "forced": 213,
+   "target": 106,
+   "box_pass": true,
+   "witness": 213
+  },
+  {
+   "p": 496609,
+   "exceptional": 1,
+   "c": 111,
+   "branch": 1,
+   "source": "ext",
+   "filed_witness": 887,
+   "K": 124180,
+   "D": 887,
+   "modulus": 21288,
+   "residues": [
+    6985
+   ],
+   "forced": 1774,
+   "target": 110,
+   "box_pass": true,
+   "witness": 887
+  },
+  {
+   "p": 496609,
+   "exceptional": 1,
+   "c": 111,
+   "branch": 2,
+   "source": "ext",
+   "filed_witness": 5,
+   "K": 124180,
+   "D": 5,
+   "modulus": 4440,
+   "residues": [
+    3769
+   ],
+   "forced": 10,
+   "target": 5,
+   "box_pass": true,
+   "witness": 5
+  },
+  {
+   "p": 496609,
+   "exceptional": 1,
+   "c": 131,
+   "branch": 1,
+   "source": "ext",
+   "filed_witness": 41395,
+   "K": 124185,
+   "D": 41395,
+   "modulus": 993480,
+   "residues": [
+    496609
+   ],
+   "forced": 124185,
+   "target": 130,
+   "box_pass": true,
+   "witness": 41395
+  },
+  {
+   "p": 496609,
+   "exceptional": 1,
+   "c": 143,
+   "branch": 1,
+   "source": "ext",
+   "filed_witness": 1572,
+   "K": 124188,
+   "D": 1572,
+   "modulus": 6288,
+   "residues": [
+    6145
+   ],
+   "forced": 1572,
+   "target": 142,
+   "box_pass": true,
+   "witness": 1572
+  },
+  {
+   "p": 496609,
+   "exceptional": 1,
+   "c": 143,
+   "branch": 2,
+   "source": "ext",
+   "filed_witness": 316,
+   "K": 124188,
+   "D": 316,
+   "modulus": 542256,
+   "residues": [
+    496609
+   ],
+   "forced": 948,
+   "target": 30,
+   "box_pass": true,
+   "witness": 316
+  },
+  {
+   "p": 695689,
+   "exceptional": 1,
+   "c": 71,
+   "branch": 1,
+   "source": "ext",
+   "filed_witness": 780,
+   "K": 173940,
+   "D": 780,
+   "modulus": 3120,
+   "residues": [
+    3049
+   ],
+   "forced": 780,
+   "target": 70,
+   "box_pass": true,
+   "witness": 780
+  },
+  {
+   "p": 695689,
+   "exceptional": 1,
+   "c": 71,
+   "branch": 2,
+   "source": "ext",
+   "filed_witness": 892,
+   "K": 173940,
+   "D": 892,
+   "modulus": 759984,
+   "residues": [
+    695689
+   ],
+   "forced": 2676,
+   "target": 40,
+   "box_pass": true,
+   "witness": 892
+  },
+  {
+   "p": 695689,
+   "exceptional": 1,
+   "c": 111,
+   "branch": 1,
+   "source": "ext",
+   "filed_witness": 1775,
+   "K": 173950,
+   "D": 1775,
+   "modulus": 42600,
+   "residues": [
+    14089
+   ],
+   "forced": 3550,
+   "target": 110,
+   "box_pass": true,
+   "witness": 1775
+  },
+  {
+   "p": 695689,
+   "exceptional": 1,
+   "c": 143,
+   "branch": 2,
+   "source": "ext",
+   "filed_witness": 6,
+   "K": 173958,
+   "D": 6,
+   "modulus": 3432,
+   "residues": [
+    2425
+   ],
+   "forced": 6,
+   "target": 6,
+   "box_pass": true,
+   "witness": 6
+  },
+  {
+   "p": 944329,
+   "exceptional": 1,
+   "c": 143,
+   "branch": 1,
+   "source": "ext",
+   "filed_witness": 2001,
+   "K": 236118,
+   "D": 2001,
+   "modulus": 16008,
+   "residues": [
+    15865
+   ],
+   "forced": 4002,
+   "target": 142,
+   "box_pass": true,
+   "witness": 2001
+  },
+  {
+   "p": 944329,
+   "exceptional": 1,
+   "c": 167,
+   "branch": 1,
+   "source": "ext",
+   "filed_witness": 16866,
+   "K": 236124,
+   "D": 16866,
+   "modulus": 67464,
+   "residues": [
+    67297
+   ],
+   "forced": 16866,
+   "target": 166,
+   "box_pass": true,
+   "witness": 16866
+  },
+  {
+   "p": 1430641,
+   "exceptional": 1,
+   "c": 71,
+   "branch": 2,
+   "source": "ext",
+   "filed_witness": 9,
+   "K": 357678,
+   "D": 9,
+   "modulus": 5112,
+   "residues": [
+    4393
+   ],
+   "forced": 18,
+   "target": 9,
+   "box_pass": true,
+   "witness": 9
+  },
+  {
+   "p": 1430641,
+   "exceptional": 1,
+   "c": 103,
+   "branch": 2,
+   "source": "ext",
+   "filed_witness": 29,
+   "K": 357686,
+   "D": 29,
+   "modulus": 71688,
+   "residues": [
+    68569
+   ],
+   "forced": 58,
+   "target": 29,
+   "box_pass": true,
+   "witness": 29
+  },
+  {
+   "p": 1430641,
+   "exceptional": 1,
+   "c": 159,
+   "branch": 1,
+   "source": "ext",
+   "filed_witness": 7154,
+   "K": 357700,
+   "D": 7154,
+   "modulus": 85848,
+   "residues": [
+    57073
+   ],
+   "forced": 7154,
+   "target": 158,
+   "box_pass": true,
+   "witness": 7154
+  },
+  {
+   "p": 1430641,
+   "exceptional": 1,
+   "c": 187,
+   "branch": 1,
+   "source": "ext",
+   "filed_witness": 373,
+   "K": 357707,
+   "D": 373,
+   "modulus": 8952,
+   "residues": [
+    7273
+   ],
+   "forced": 373,
+   "target": 186,
+   "box_pass": true,
+   "witness": 373
+  },
+  {
+   "p": 1430641,
+   "exceptional": 1,
+   "c": 195,
+   "branch": 2,
+   "source": "ext",
+   "filed_witness": 1049,
+   "K": 357709,
+   "D": 1049,
+   "modulus": 1636440,
+   "residues": [
+    1430641
+   ],
+   "forced": 1049,
+   "target": 74,
+   "box_pass": true,
+   "witness": 1049
+  }
+ ],
+ "passes": [
+  {
+   "c": 59,
+   "D": 1415,
+   "branch": 1,
+   "modulus": 33960,
+   "residues": [
+    16921
+   ],
+   "forced": 4245,
+   "witness": 1415,
+   "a": 24,
+   "generating": [
+    118801
+   ],
+   "members": 10,
+   "members_exc": 3,
+   "density_num": 1,
+   "density_den": 1128,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 31,
+   "D": 5486,
+   "branch": 1,
+   "modulus": 65832,
+   "residues": [
+    21913
+   ],
+   "forced": 5486,
+   "witness": 5486,
+   "a": 177,
+   "generating": [
+    219409
+   ],
+   "members": 2,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 2520,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 59,
+   "D": 18289,
+   "branch": 1,
+   "modulus": 438936,
+   "residues": [
+    219409
+   ],
+   "forced": 54867,
+   "witness": 18289,
+   "a": 310,
+   "generating": [
+    219409
+   ],
+   "members": 1,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 18288,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 11,
+   "D": 8271,
+   "branch": 1,
+   "modulus": 66168,
+   "residues": [
+    33073
+   ],
+   "forced": 8271,
+   "witness": 8271,
+   "a": 752,
+   "generating": [
+    430081
+   ],
+   "members": 7,
+   "members_exc": 3,
+   "density_num": 1,
+   "density_den": 2754,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 47,
+   "D": 26883,
+   "branch": 1,
+   "modulus": 215064,
+   "residues": [
+    215017
+   ],
+   "forced": 53766,
+   "witness": 26883,
+   "a": 572,
+   "generating": [
+    430081
+   ],
+   "members": 1,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 8568,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 51,
+   "D": 563,
+   "branch": 2,
+   "modulus": 229704,
+   "residues": [
+    200377
+   ],
+   "forced": 563,
+   "witness": 563,
+   "a": null,
+   "generating": [
+    430081
+   ],
+   "members": 2,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 8992,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 51,
+   "D": 12035,
+   "branch": 1,
+   "modulus": 288840,
+   "residues": [
+    240649
+   ],
+   "forced": 12035,
+   "witness": 12035,
+   "a": 236,
+   "generating": [
+    529489
+   ],
+   "members": 1,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 9184,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 23,
+   "D": 33717,
+   "branch": 1,
+   "modulus": 269736,
+   "residues": [
+    269713
+   ],
+   "forced": 67434,
+   "witness": 33717,
+   "a": 1466,
+   "generating": [
+    539449
+   ],
+   "members": 2,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 11238,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 35,
+   "D": 671,
+   "branch": 2,
+   "modulus": 563640,
+   "residues": [
+    539449
+   ],
+   "forced": 2013,
+   "witness": 671,
+   "a": null,
+   "generating": [
+    539449
+   ],
+   "members": 1,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 14400,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 23,
+   "D": 72978,
+   "branch": 1,
+   "modulus": 291912,
+   "residues": [
+    291889
+   ],
+   "forced": 72978,
+   "witness": 72978,
+   "a": 3173,
+   "generating": [
+    583801
+   ],
+   "members": 2,
+   "members_exc": 2,
+   "density_num": 1,
+   "density_den": 12162,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 31,
+   "D": 6346,
+   "branch": 2,
+   "modulus": 2360712,
+   "residues": [
+    583801
+   ],
+   "forced": 6346,
+   "witness": 6346,
+   "a": null,
+   "generating": [
+    583801
+   ],
+   "members": 1,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 89640,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 59,
+   "D": 145965,
+   "branch": 1,
+   "modulus": 1167720,
+   "residues": [
+    583801
+   ],
+   "forced": 145965,
+   "witness": 145965,
+   "a": 2474,
+   "generating": [
+    583801
+   ],
+   "members": 1,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 37728,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 11,
+   "D": 8157,
+   "branch": 2,
+   "modulus": 717816,
+   "residues": [
+    619921
+   ],
+   "forced": 8157,
+   "witness": 8157,
+   "a": null,
+   "generating": [
+    619921
+   ],
+   "members": 1,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 27180,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 19,
+   "D": 695,
+   "branch": 2,
+   "modulus": 316920,
+   "residues": [
+    303001
+   ],
+   "forced": 695,
+   "witness": 695,
+   "a": null,
+   "generating": [
+    619921
+   ],
+   "members": 2,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 9936,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 31,
+   "D": 17669,
+   "branch": 1,
+   "modulus": 424056,
+   "residues": [
+    282673
+   ],
+   "forced": 35338,
+   "witness": 17669,
+   "a": 570,
+   "generating": [
+    706729
+   ],
+   "members": 1,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 17668,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 19,
+   "D": 15389,
+   "branch": 1,
+   "modulus": 369336,
+   "residues": [
+    61537
+   ],
+   "forced": 15389,
+   "witness": 15389,
+   "a": 810,
+   "generating": [
+    800209
+   ],
+   "members": 2,
+   "members_exc": 0,
+   "density_num": 1,
+   "density_den": 13980,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 31,
+   "D": 14290,
+   "branch": 1,
+   "modulus": 171480,
+   "residues": [
+    114289
+   ],
+   "forced": 14290,
+   "witness": 14290,
+   "a": 461,
+   "generating": [
+    800209
+   ],
+   "members": 1,
+   "members_exc": 0,
+   "density_num": 1,
+   "density_den": 5712,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 47,
+   "D": 73178,
+   "branch": 1,
+   "modulus": 878136,
+   "residues": [
+    878089
+   ],
+   "forced": 219534,
+   "witness": 73178,
+   "a": 1557,
+   "generating": [
+    878089
+   ],
+   "members": 1,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 31356,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 23,
+   "D": 28887,
+   "branch": 1,
+   "modulus": 231096,
+   "residues": [
+    231073
+   ],
+   "forced": 57774,
+   "witness": 28887,
+   "a": 1256,
+   "generating": [
+    924361
+   ],
+   "members": 2,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 9628,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 31,
+   "D": 33014,
+   "branch": 1,
+   "modulus": 396168,
+   "residues": [
+    132025
+   ],
+   "forced": 33014,
+   "witness": 33014,
+   "a": 1065,
+   "generating": [
+    924361
+   ],
+   "members": 1,
+   "members_exc": 0,
+   "density_num": 1,
+   "density_den": 15520,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 59,
+   "D": 81065,
+   "branch": 1,
+   "modulus": 1945560,
+   "residues": [
+    972721
+   ],
+   "forced": 243195,
+   "witness": 81065,
+   "a": 1374,
+   "generating": [
+    972721
+   ],
+   "members": 1,
+   "members_exc": 0,
+   "density_num": 1,
+   "density_den": 62640,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 11,
+   "D": 2991,
+   "branch": 1,
+   "modulus": 23928,
+   "residues": [
+    11953
+   ],
+   "forced": 2991,
+   "witness": 2991,
+   "a": 272,
+   "generating": [
+    1016929
+   ],
+   "members": 17,
+   "members_exc": 4,
+   "density_num": 1,
+   "density_den": 996,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 11,
+   "D": 2991,
+   "branch": 2,
+   "modulus": 263208,
+   "residues": [
+    227305
+   ],
+   "forced": 2991,
+   "witness": 2991,
+   "a": null,
+   "generating": [
+    1016929
+   ],
+   "members": 2,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 9960,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 19,
+   "D": 2621,
+   "branch": 1,
+   "modulus": 62904,
+   "residues": [
+    10465
+   ],
+   "forced": 2621,
+   "witness": 2621,
+   "a": 138,
+   "generating": [
+    1016929
+   ],
+   "members": 6,
+   "members_exc": 2,
+   "density_num": 1,
+   "density_den": 2620,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 11,
+   "D": 20151,
+   "branch": 1,
+   "modulus": 161208,
+   "residues": [
+    80593
+   ],
+   "forced": 20151,
+   "witness": 20151,
+   "a": 1832,
+   "generating": [
+    1047841
+   ],
+   "members": 1,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 6714,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 19,
+   "D": 2165,
+   "branch": 1,
+   "modulus": 51960,
+   "residues": [
+    8641
+   ],
+   "forced": 2165,
+   "witness": 2165,
+   "a": 114,
+   "generating": [
+    1047841
+   ],
+   "members": 11,
+   "members_exc": 4,
+   "density_num": 1,
+   "density_den": 1728,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 47,
+   "D": 43662,
+   "branch": 1,
+   "modulus": 174648,
+   "residues": [
+    174601
+   ],
+   "forced": 43662,
+   "witness": 43662,
+   "a": 929,
+   "generating": [
+    1047841
+   ],
+   "members": 1,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 6876,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 47,
+   "D": 1644,
+   "branch": 1,
+   "modulus": 6576,
+   "residues": [
+    6529
+   ],
+   "forced": 1644,
+   "witness": 1644,
+   "a": 35,
+   "generating": [
+    1071841
+   ],
+   "members": 48,
+   "members_exc": 13,
+   "density_num": 1,
+   "density_den": 272,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 47,
+   "D": 652,
+   "branch": 2,
+   "modulus": 367728,
+   "residues": [
+    336385
+   ],
+   "forced": 1956,
+   "witness": 652,
+   "a": null,
+   "generating": [
+    1071841
+   ],
+   "members": 1,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 14904,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 51,
+   "D": 1403,
+   "branch": 2,
+   "modulus": 572424,
+   "residues": [
+    499417
+   ],
+   "forced": 1403,
+   "witness": 1403,
+   "a": null,
+   "generating": [
+    1071841
+   ],
+   "members": 1,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 21120,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 59,
+   "D": 89325,
+   "branch": 1,
+   "modulus": 714600,
+   "residues": [
+    357241
+   ],
+   "forced": 89325,
+   "witness": 89325,
+   "a": 1514,
+   "generating": [
+    1071841
+   ],
+   "members": 2,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 23760,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 39,
+   "D": 4055,
+   "branch": 1,
+   "modulus": 97320,
+   "residues": [
+    32401
+   ],
+   "forced": 8110,
+   "witness": 4055,
+   "a": 104,
+   "generating": [
+    1102921
+   ],
+   "members": 7,
+   "members_exc": 3,
+   "density_num": 1,
+   "density_den": 3240,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 39,
+   "D": 4055,
+   "branch": 2,
+   "modulus": 1265160,
+   "residues": [
+    1102921
+   ],
+   "forced": 8110,
+   "witness": 4055,
+   "a": null,
+   "generating": [
+    1102921
+   ],
+   "members": 1,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 38880,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 35,
+   "D": 16869,
+   "branch": 1,
+   "modulus": 134952,
+   "residues": [
+    67441
+   ],
+   "forced": 16869,
+   "witness": 16869,
+   "a": 482,
+   "generating": [
+    1282009
+   ],
+   "members": 4,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 5622,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 59,
+   "D": 2949,
+   "branch": 1,
+   "modulus": 23592,
+   "residues": [
+    11737
+   ],
+   "forced": 2949,
+   "witness": 2949,
+   "a": 50,
+   "generating": [
+    1450849
+   ],
+   "members": 11,
+   "members_exc": 4,
+   "density_num": 1,
+   "density_den": 982,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 87,
+   "D": 2,
+   "branch": 2,
+   "modulus": 696,
+   "residues": [
+    433
+   ],
+   "forced": 2,
+   "witness": 2,
+   "a": null,
+   "generating": [
+    2521
+   ],
+   "members": 511,
+   "members_exc": 100,
+   "density_num": 1,
+   "density_den": 28,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 67,
+   "D": 1,
+   "branch": 2,
+   "modulus": 1608,
+   "residues": [
+    937
+   ],
+   "forced": 1,
+   "witness": 1,
+   "a": null,
+   "generating": [
+    21841
+   ],
+   "members": 213,
+   "members_exc": 43,
+   "density_num": 1,
+   "density_den": 66,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 135,
+   "D": 134,
+   "branch": 1,
+   "modulus": 1608,
+   "residues": [
+    937
+   ],
+   "forced": 134,
+   "witness": 134,
+   "a": 1,
+   "generating": [
+    21841
+   ],
+   "members": 213,
+   "members_exc": 43,
+   "density_num": 1,
+   "density_den": 66,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 163,
+   "D": 1,
+   "branch": 2,
+   "modulus": 3912,
+   "residues": [
+    2281
+   ],
+   "forced": 1,
+   "witness": 1,
+   "a": null,
+   "generating": [
+    21841
+   ],
+   "members": 85,
+   "members_exc": 18,
+   "density_num": 1,
+   "density_den": 162,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 83,
+   "D": 15603,
+   "branch": 1,
+   "modulus": 124824,
+   "residues": [
+    62329
+   ],
+   "forced": 15603,
+   "witness": 15603,
+   "a": 188,
+   "generating": [
+    436801
+   ],
+   "members": 4,
+   "members_exc": 2,
+   "density_num": 1,
+   "density_den": 4452,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 95,
+   "D": 9,
+   "branch": 2,
+   "modulus": 6840,
+   "residues": [
+    5881
+   ],
+   "forced": 18,
+   "witness": 9,
+   "a": null,
+   "generating": [
+    436801
+   ],
+   "members": 71,
+   "members_exc": 15,
+   "density_num": 1,
+   "density_den": 216,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 111,
+   "D": 332,
+   "branch": 1,
+   "modulus": 3984,
+   "residues": [
+    2545
+   ],
+   "forced": 332,
+   "witness": 332,
+   "a": 3,
+   "generating": [
+    436801
+   ],
+   "members": 94,
+   "members_exc": 21,
+   "density_num": 1,
+   "density_den": 164,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 111,
+   "D": 1316,
+   "branch": 2,
+   "modulus": 584304,
+   "residues": [
+    436801
+   ],
+   "forced": 1316,
+   "witness": 1316,
+   "a": null,
+   "generating": [
+    436801
+   ],
+   "members": 1,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 19872,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 131,
+   "D": 477,
+   "branch": 2,
+   "modulus": 499896,
+   "residues": [
+    436801
+   ],
+   "forced": 477,
+   "witness": 477,
+   "a": null,
+   "generating": [
+    436801
+   ],
+   "members": 3,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 20280,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 151,
+   "D": 193,
+   "branch": 2,
+   "modulus": 699432,
+   "residues": [
+    436801
+   ],
+   "forced": 386,
+   "witness": 193,
+   "a": null,
+   "generating": [
+    436801
+   ],
+   "members": 1,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 28800,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 167,
+   "D": 238,
+   "branch": 2,
+   "modulus": 476952,
+   "residues": [
+    436801
+   ],
+   "forced": 714,
+   "witness": 238,
+   "a": null,
+   "generating": [
+    436801
+   ],
+   "members": 2,
+   "members_exc": 2,
+   "density_num": 1,
+   "density_den": 15936,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 191,
+   "D": 27312,
+   "branch": 1,
+   "modulus": 109248,
+   "residues": [
+    109057
+   ],
+   "forced": 27312,
+   "witness": 27312,
+   "a": 143,
+   "generating": [
+    436801
+   ],
+   "members": 2,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 4544,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 191,
+   "D": 16,
+   "branch": 2,
+   "modulus": 36672,
+   "residues": [
+    33409
+   ],
+   "forced": 48,
+   "witness": 16,
+   "a": null,
+   "generating": [
+    436801
+   ],
+   "members": 8,
+   "members_exc": 3,
+   "density_num": 1,
+   "density_den": 1520,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 199,
+   "D": 109250,
+   "branch": 1,
+   "modulus": 1311000,
+   "residues": [
+    436801
+   ],
+   "forced": 109250,
+   "witness": 109250,
+   "a": 549,
+   "generating": [
+    436801
+   ],
+   "members": 1,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 39600,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 63,
+   "D": 1826,
+   "branch": 1,
+   "modulus": 21912,
+   "residues": [
+    14545
+   ],
+   "forced": 1826,
+   "witness": 1826,
+   "a": 29,
+   "generating": [
+    496609
+   ],
+   "members": 19,
+   "members_exc": 4,
+   "density_num": 1,
+   "density_den": 820,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 63,
+   "D": 83,
+   "branch": 2,
+   "modulus": 41832,
+   "residues": [
+    36457
+   ],
+   "forced": 166,
+   "witness": 83,
+   "a": null,
+   "generating": [
+    496609
+   ],
+   "members": 10,
+   "members_exc": 3,
+   "density_num": 1,
+   "density_den": 1476,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 83,
+   "D": 63,
+   "branch": 2,
+   "modulus": 41832,
+   "residues": [
+    36457
+   ],
+   "forced": 63,
+   "witness": 63,
+   "a": null,
+   "generating": [
+    496609
+   ],
+   "members": 10,
+   "members_exc": 3,
+   "density_num": 1,
+   "density_den": 1476,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 107,
+   "D": 213,
+   "branch": 1,
+   "modulus": 1704,
+   "residues": [
+    745
+   ],
+   "forced": 213,
+   "witness": 213,
+   "a": 2,
+   "generating": [
+    496609
+   ],
+   "members": 207,
+   "members_exc": 46,
+   "density_num": 1,
+   "density_den": 70,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 111,
+   "D": 887,
+   "branch": 1,
+   "modulus": 21288,
+   "residues": [
+    6985
+   ],
+   "forced": 1774,
+   "witness": 887,
+   "a": 8,
+   "generating": [
+    496609
+   ],
+   "members": 13,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 886,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 111,
+   "D": 5,
+   "branch": 2,
+   "modulus": 4440,
+   "residues": [
+    3769
+   ],
+   "forced": 10,
+   "witness": 5,
+   "a": null,
+   "generating": [
+    496609
+   ],
+   "members": 108,
+   "members_exc": 21,
+   "density_num": 1,
+   "density_den": 144,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 131,
+   "D": 41395,
+   "branch": 1,
+   "modulus": 993480,
+   "residues": [
+    496609
+   ],
+   "forced": 124185,
+   "witness": 41395,
+   "a": 316,
+   "generating": [
+    496609
+   ],
+   "members": 2,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 31104,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 143,
+   "D": 1572,
+   "branch": 1,
+   "modulus": 6288,
+   "residues": [
+    6145
+   ],
+   "forced": 1572,
+   "witness": 1572,
+   "a": 11,
+   "generating": [
+    496609
+   ],
+   "members": 65,
+   "members_exc": 18,
+   "density_num": 1,
+   "density_den": 260,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 143,
+   "D": 316,
+   "branch": 2,
+   "modulus": 542256,
+   "residues": [
+    496609
+   ],
+   "forced": 948,
+   "witness": 316,
+   "a": null,
+   "generating": [
+    496609
+   ],
+   "members": 1,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 18720,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 71,
+   "D": 780,
+   "branch": 1,
+   "modulus": 3120,
+   "residues": [
+    3049
+   ],
+   "forced": 780,
+   "witness": 780,
+   "a": 11,
+   "generating": [
+    695689
+   ],
+   "members": 148,
+   "members_exc": 25,
+   "density_num": 1,
+   "density_den": 96,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 71,
+   "D": 892,
+   "branch": 2,
+   "modulus": 759984,
+   "residues": [
+    695689
+   ],
+   "forced": 2676,
+   "witness": 892,
+   "a": null,
+   "generating": [
+    695689
+   ],
+   "members": 2,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 31080,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 111,
+   "D": 1775,
+   "branch": 1,
+   "modulus": 42600,
+   "residues": [
+    14089
+   ],
+   "forced": 3550,
+   "witness": 1775,
+   "a": 16,
+   "generating": [
+    695689
+   ],
+   "members": 13,
+   "members_exc": 5,
+   "density_num": 1,
+   "density_den": 1400,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 143,
+   "D": 6,
+   "branch": 2,
+   "modulus": 3432,
+   "residues": [
+    2425
+   ],
+   "forced": 6,
+   "witness": 6,
+   "a": null,
+   "generating": [
+    695689
+   ],
+   "members": 124,
+   "members_exc": 41,
+   "density_num": 1,
+   "density_den": 120,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 143,
+   "D": 2001,
+   "branch": 1,
+   "modulus": 16008,
+   "residues": [
+    15865
+   ],
+   "forced": 4002,
+   "witness": 2001,
+   "a": 14,
+   "generating": [
+    944329
+   ],
+   "members": 29,
+   "members_exc": 10,
+   "density_num": 1,
+   "density_den": 616,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 167,
+   "D": 16866,
+   "branch": 1,
+   "modulus": 67464,
+   "residues": [
+    67297
+   ],
+   "forced": 16866,
+   "witness": 16866,
+   "a": 101,
+   "generating": [
+    944329
+   ],
+   "members": 5,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 2808,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 71,
+   "D": 9,
+   "branch": 2,
+   "modulus": 5112,
+   "residues": [
+    4393
+   ],
+   "forced": 18,
+   "witness": 9,
+   "a": null,
+   "generating": [
+    1430641
+   ],
+   "members": 61,
+   "members_exc": 11,
+   "density_num": 1,
+   "density_den": 210,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 103,
+   "D": 29,
+   "branch": 2,
+   "modulus": 71688,
+   "residues": [
+    68569
+   ],
+   "forced": 58,
+   "witness": 29,
+   "a": null,
+   "generating": [
+    1430641
+   ],
+   "members": 5,
+   "members_exc": 3,
+   "density_num": 1,
+   "density_den": 2856,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 159,
+   "D": 7154,
+   "branch": 1,
+   "modulus": 85848,
+   "residues": [
+    57073
+   ],
+   "forced": 7154,
+   "witness": 7154,
+   "a": 45,
+   "generating": [
+    1430641
+   ],
+   "members": 7,
+   "members_exc": 3,
+   "density_num": 1,
+   "density_den": 3024,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 187,
+   "D": 373,
+   "branch": 1,
+   "modulus": 8952,
+   "residues": [
+    7273
+   ],
+   "forced": 373,
+   "witness": 373,
+   "a": 2,
+   "generating": [
+    1430641
+   ],
+   "members": 39,
+   "members_exc": 6,
+   "density_num": 1,
+   "density_den": 372,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  },
+  {
+   "c": 195,
+   "D": 1049,
+   "branch": 2,
+   "modulus": 1636440,
+   "residues": [
+    1430641
+   ],
+   "forced": 1049,
+   "witness": 1049,
+   "a": null,
+   "generating": [
+    1430641
+   ],
+   "members": 1,
+   "members_exc": 1,
+   "density_num": 1,
+   "density_den": 50304,
+   "gate_s3": "PASS",
+   "gate_s3_failures": [],
+   "gate_s4": "PASS",
+   "gate_s4_failures": []
+  }
+ ]
+}

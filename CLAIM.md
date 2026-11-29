@@ -210,6 +210,77 @@ No cap, proved or disproved, certifies any prime.
 (N7+-REMAIN) remains open and untouched. None of the four is a
 claim about the Erdős–Straus conjecture itself.
 
+## Component 5 — the (DIV-OBL) catalogue and measurement record (bundle3/)
+
+Component 5 is a systematic, verified catalogue and measurement
+record inside a classical programme. It is not a results bundle,
+and its items are claimed only at the scopes below. Full
+statements, records and data are in bundle3/.
+
+CLAIM 5G (measurement; criterion credited). The criterion
+measured is Lopez's Type A (d1 = 1) condition: Dahan's Paper I,
+section 5.2, Proposition 5.4(a) states that Lopez's Type A
+condition is Theorem 2.3 restricted to d1 = 1; F1 is that
+collapse and F2 its twisted-branch analogue (Theorem 2.6);
+Dahan is credited with Theorems 2.3 / 2.6 and the equivalence,
+and claims no priority for it. This programme's content is only
+the measurement, in the canonical-certificate normalisation over
+the B5 population (primes n = 1 (mod 24), n <= 1,521,937): the
+F1/F2 obligation is satisfiable at canonical (c, branch) for
+2,992 of 3,054 budget-exceptional primes, at some c in C59 for
+3,047 of 3,054, and the 7 holdouts are satisfied at some
+c in (59, 199]. Every number is about the measured range
+(canonical c; the sweep c in C59; the extension range for the 7
+holdouts only) and the F1/F2 route only. The failure
+characterisation (type-H count 0; all 101 canonical failures are
+exponent-box reach failures) and the d1 > 1 item are
+OBSERVATION-grade at their filed scopes and are claimed only as
+observations — never a theorem about all primes, all c, or the
+divisor criterion in general. The 2521 consistency note is
+qualitative only. The 7 holdouts are budget-exceptional primes
+with Theorem 2.3 witnesses already on file; nothing in Claim 5G
+certifies or decertifies any prime.
+
+CLAIM 5H (tool note — NOT a claim of this package). The
+(DIV-OBL-CHAIN) chain criterion is standard zero-sum theory
+material — the coset decomposition; the D*(G) = 1 + sum(n_i - 1)
+extremal basis-box construction and the inductive method of
+zero-sum theory; complete-set subset-sum counting (Olson;
+Diderrich–Mann; Hamidoune) — verdict FOUND-IN-SECONDARY. It is
+included only as a tool note, never as a result of this package.
+The only content claimed around it is application bookkeeping,
+labelled as data (death steps on the 101 failures of Claim 5G;
+the 3,834-row distance-from-necessary counts).
+
+CLAIM 5I (class family; mechanism credited). Per class, a Shape
+A verification is a direct application of Dahan's Theorem 2.3 to
+a forced divisor, and is claimed as exactly that. The prototype
+class (n = 97 (mod 120)) is classical — Paper I's introduction
+dispatches it by elementary identities of Mordell's vintage and
+by Theorem 2.3 at c = 3 — and is presented as the recovered
+prototype, never as a discovered class. The
+covering-by-type-associated-classes programme is Lopez's
+(arXiv:2404.01508); Shape A is a finite verified family inside
+its terrain, inside the classical Mordell/Terzi covering genre.
+What is claimed is exactly: the systematic enumeration at the
+filed grid (c in C59, D in [2, 500], plus the 69 targeted closure
+pairs), the Stage V verification standard per class (29,850
+formula-verified class results; each class a covering result for
+its class only), the 25-prime closure (14,375 of 14,375 in-range
+primes in a verified class — a descriptive statement about a
+finite population), and the exact partial union density
+7691/8640 among primes = 1 (mod 24), stated only as a partial
+lower bound, never a coverage claim about all n; the full union
+density is not exactly computed. These are divisor-conditioned
+identities; the Mordell barrier concerns polynomial identities
+and is not implied beaten. The family is not claimed complete or
+maximal beyond the filed closure.
+
+CLAIM 5j (what Component 5 is not). No item of Component 5 is a
+claim about the Erdős–Straus conjecture itself; nothing in it
+certifies or decertifies any prime; (N7+-REMAIN) remains open
+and untouched.
+
 ## What is not claimed anywhere in this package
 
 - No solution, partial solution or progress claim for the
@@ -222,5 +293,10 @@ claim about the Erdős–Straus conjecture itself.
 - No statement about any individual prime from Component 4, no
   cap or identity there presented as certifying any prime, and
   no resolution of (N7+-REMAIN) from Component 4 either.
+- Nothing from Component 5 beyond a catalogue and measurement
+  record at its filed scopes: the chain criterion there is
+  standard material presented as a tool, the divisor criterion
+  is Lopez's, the class mechanism is Dahan's Theorem 2.3, and
+  no resolution of (N7+-REMAIN) from Component 5 either.
 - No novelty, priority or exclusivity claim: see NOVELTY.md for the
   graded verdict and its search limits.

@@ -4,11 +4,13 @@
 > checking. Every number in this package can be reproduced from the
 > included code and data; nothing here requires trusting the prose.
 
-This package contains four independent, self-verifying
+This package contains five independent, self-verifying
 components: two computational results (Components 1 and 2, v1.0.0),
 two proved pattern-level lemmas (Component 3, added in v1.1.0),
-and four subgroup-class pattern statements (Component 4, added in
-v1.2.0). The exact claims are stated in CLAIM.md (the comparator
+four subgroup-class pattern statements (Component 4, added in
+v1.2.0), and a verified catalogue and measurement record inside a
+classical programme (Component 5, added in v1.3.0 — not a results
+bundle; see its section below). The exact claims are stated in CLAIM.md (the comparator
 file); SCOPE.md states what each component does and does not cover;
 NOVELTY.md gives the graded novelty verdict with its search limits.
 No claim about the Erdős–Straus conjecture itself is made anywhere
@@ -166,6 +168,65 @@ disproved, certifies any prime; (N7+-REMAIN) remains open and
 untouched; and no claim about the Erdős–Straus conjecture itself
 is made.
 
+## Component 5 — the (DIV-OBL) line: a verified catalogue and measurement record (bundle3/)
+
+Component 5 differs in kind from Components 1–4: it is **not a
+results bundle**. Per its novelty audit (bundle3/audit/
+NOVELTY_AUDIT_3.md), the criteria it uses are classical — the
+divisor criterion is Lopez's Type A, via Dahan's Paper I
+Proposition 5.4(a) / section 5.2 and Theorems 2.3 / 2.6; the
+class family of Item I is a direct application of Dahan's
+Theorem 2.3 per class, inside the classical Mordell/Terzi
+covering genre and Lopez's covering programme (both credited in
+the component). What the component files is a systematic,
+verified catalogue and measurement record inside that classical
+programme (bundle3/README.md is the component's own description
+and scope statement). Its two headline items:
+
+- **Item G — the (DIV-OBL) measurement.** Over the B5 population
+  (14,375 primes n = 1 (mod 24), n <= 1,521,937), the F1/F2
+  one-divisor obligation is satisfiable at canonical (c, branch)
+  for 2,992 of 3,054 budget-exceptional primes, and at some
+  c in C59 for 3,047 of 3,054; the 7 holdouts are all satisfied
+  in the extension c in (59, 199]. Every number is about the
+  measured range and the F1/F2 route only. The failure
+  characterisation (type-H count 0; all 101 canonical failures
+  are exponent-box reach failures) and the d1 > 1 item are
+  **OBSERVATION-grade** at their filed scopes, labelled as such
+  — never a theorem about all primes, all c, or the divisor
+  criterion in general. The criterion measured is Lopez's; the
+  2521 consistency note is at qualitative strength only; the 7
+  holdouts already have Theorem 2.3 witnesses on file, and
+  nothing in G certifies or decertifies any prime.
+- **Item I — the Shape A covering family.** Per class, a direct
+  application of Dahan's Theorem 2.3 to a forced divisor — stated
+  plainly in the component. The prototype class (n = 97
+  (mod 120)) is classical (Paper I's introduction; Mordell's
+  vintage) and is presented as the recovered prototype, never as
+  a discovered class. At the filed grid, 29,850 class results are
+  formula-verified, each a covering result for its class only,
+  and the 25-prime closure puts all 14,375 of 14,375 in-range
+  primes in a verified class — a descriptive statement about a
+  finite population, not progress language about the conjecture.
+  The family's full union density is not exactly computed; the
+  exact partial statement is a union density of **7691/8640 among
+  primes = 1 (mod 24)** for the 350 classes whose modulus divides
+  360,360 — a partial lower bound, never a coverage claim about
+  all n. These are divisor-conditioned identities; the Mordell
+  barrier concerns polynomial identities and is not implied
+  beaten. The family is not claimed complete or maximal beyond
+  the filed closure.
+
+The component also contains a **tool note** (the (DIV-OBL-CHAIN)
+chain criterion): standard zero-sum theory material, verdict
+FOUND-IN-SECONDARY, presented only as a tool used by the
+programme, with its application bookkeeping labelled as data. It
+is not a component result and does not appear in this summary's
+headline items beyond this note.
+
+No claim about the Erdős–Straus conjecture itself is made, and
+(N7+-REMAIN) remains open and untouched.
+
 ## Package layout
 
 - CLAIM.md — the exact claimed statements, standalone.
@@ -184,6 +245,16 @@ is made.
   data/ (the two corroboration scripts and their results).
 - wild6/data/b5_data_reached.csv — the input table the
   shift7_lemmas corroboration scripts read by relative path.
+- bundle3/ — README.md (component description and scope),
+  MANIFEST.md (SHA-256 for the component's copied files, with
+  their sources), audit/ (the novelty audit for Items G, H, I),
+  proofs-and-records/ (the measurement, extension, verification,
+  scoping and line-state records, and the chain tool record),
+  data/ (the six computations and their filed outputs, including
+  the class register passes.csv and the ~10.8 MB
+  shapea_results.json). The scripts address pilot-tree paths and
+  read a Stage R witness table that is not part of this package;
+  bundle3/README.md states the re-run conditions exactly.
 - bundle2/ — README.md (component description and scope),
   MANIFEST.md (SHA-256 for the component's copied files, with
   their sources), audit/ (the novelty audit for Statements C–F),

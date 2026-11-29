@@ -1,0 +1,764 @@
+{
+ "controls": {
+  "E0": "PASS",
+  "E1": "PASS",
+  "E2": "PASS",
+  "E3": "PASS",
+  "E4": "PASS",
+  "E5": "PASS",
+  "E6": "PASS",
+  "E7": "PASS",
+  "E8": "PASS",
+  "E3_pairs_checked": 63
+ },
+ "part_a": {
+  "2521": {
+   "canonical": {
+    "c": 23,
+    "branch": 1,
+    "d1": 2,
+    "d2": 159,
+    "K": 636
+   },
+   "verdict": "OBLIGATION FOUND",
+   "found": [
+    [
+     87,
+     2,
+     2
+    ]
+   ]
+  },
+  "21841": {
+   "canonical": {
+    "c": 11,
+    "branch": 1,
+    "d1": 9,
+    "d2": 607,
+    "K": 5463
+   },
+   "verdict": "OBLIGATION FOUND",
+   "found": [
+    [
+     67,
+     2,
+     1
+    ],
+    [
+     135,
+     1,
+     134
+    ],
+    [
+     163,
+     2,
+     1
+    ]
+   ]
+  },
+  "436801": {
+   "canonical": {
+    "c": 31,
+    "branch": 2,
+    "d1": 11,
+    "d2": 34,
+    "K": 109208
+   },
+   "verdict": "OBLIGATION FOUND",
+   "found": [
+    [
+     83,
+     1,
+     15603
+    ],
+    [
+     95,
+     2,
+     9
+    ],
+    [
+     111,
+     1,
+     332
+    ],
+    [
+     111,
+     2,
+     1316
+    ],
+    [
+     131,
+     2,
+     477
+    ],
+    [
+     151,
+     2,
+     193
+    ],
+    [
+     167,
+     2,
+     238
+    ],
+    [
+     191,
+     1,
+     27312
+    ],
+    [
+     191,
+     2,
+     16
+    ],
+    [
+     199,
+     1,
+     109250
+    ]
+   ]
+  },
+  "496609": {
+   "canonical": {
+    "c": 51,
+    "branch": 1,
+    "d1": 19,
+    "d2": 1307,
+    "K": 124165
+   },
+   "verdict": "OBLIGATION FOUND",
+   "found": [
+    [
+     63,
+     1,
+     1826
+    ],
+    [
+     63,
+     2,
+     83
+    ],
+    [
+     83,
+     2,
+     63
+    ],
+    [
+     107,
+     1,
+     213
+    ],
+    [
+     111,
+     1,
+     887
+    ],
+    [
+     111,
+     2,
+     5
+    ],
+    [
+     131,
+     1,
+     41395
+    ],
+    [
+     143,
+     1,
+     1572
+    ],
+    [
+     143,
+     2,
+     316
+    ]
+   ]
+  },
+  "695689": {
+   "canonical": {
+    "c": 19,
+    "branch": 2,
+    "d1": 17,
+    "d2": 787,
+    "K": 173927
+   },
+   "verdict": "OBLIGATION FOUND",
+   "found": [
+    [
+     71,
+     1,
+     780
+    ],
+    [
+     71,
+     2,
+     892
+    ],
+    [
+     111,
+     1,
+     1775
+    ],
+    [
+     143,
+     2,
+     6
+    ]
+   ]
+  },
+  "944329": {
+   "canonical": {
+    "c": 47,
+    "branch": 1,
+    "d1": 2,
+    "d2": 327,
+    "K": 236094
+   },
+   "verdict": "OBLIGATION FOUND",
+   "found": [
+    [
+     143,
+     1,
+     2001
+    ],
+    [
+     167,
+     1,
+     16866
+    ]
+   ]
+  },
+  "1430641": {
+   "canonical": {
+    "c": 11,
+    "branch": 2,
+    "d1": 51,
+    "d2": 1,
+    "K": 357663
+   },
+   "verdict": "OBLIGATION FOUND",
+   "found": [
+    [
+     71,
+     2,
+     9
+    ],
+    [
+     103,
+     2,
+     29
+    ],
+    [
+     159,
+     1,
+     7154
+    ],
+    [
+     187,
+     1,
+     373
+    ],
+    [
+     195,
+     2,
+     1049
+    ]
+   ]
+  }
+ },
+ "part_b_summary": {
+  "2521": {
+   "branch_1": {
+    "d1pass": {
+     "2": {
+      "n_passing_d2": 1,
+      "smallest_d2": 159,
+      "coprime_pair_exists": true
+     },
+     "4": {
+      "n_passing_d2": 1,
+      "smallest_d2": 318,
+      "coprime_pair_exists": false
+     },
+     "159": {
+      "n_passing_d2": 1,
+      "smallest_d2": 2,
+      "coprime_pair_exists": true
+     },
+     "318": {
+      "n_passing_d2": 1,
+      "smallest_d2": 4,
+      "coprime_pair_exists": false
+     }
+    },
+    "n_passing_pairs": 4,
+    "residue_d1_set": [
+     2,
+     4,
+     159,
+     318
+    ]
+   },
+   "branch_2": {
+    "d1pass": {
+     "3": {
+      "n_passing_d2": 1,
+      "smallest_d2": 4,
+      "coprime_pair_exists": true
+     },
+     "159": {
+      "n_passing_d2": 1,
+      "smallest_d2": 212,
+      "coprime_pair_exists": false
+     }
+    },
+    "n_passing_pairs": 2,
+    "residue_d1_set": [
+     3,
+     159
+    ]
+   }
+  },
+  "21841": {
+   "branch_1": {
+    "d1pass": {
+     "9": {
+      "n_passing_d2": 1,
+      "smallest_d2": 607,
+      "coprime_pair_exists": true
+     },
+     "607": {
+      "n_passing_d2": 1,
+      "smallest_d2": 9,
+      "coprime_pair_exists": true
+     }
+    },
+    "n_passing_pairs": 2,
+    "residue_d1_set": [
+     9,
+     607
+    ]
+   },
+   "branch_2": {
+    "d1pass": {
+     "9": {
+      "n_passing_d2": 1,
+      "smallest_d2": 1,
+      "coprime_pair_exists": true
+     },
+     "5463": {
+      "n_passing_d2": 1,
+      "smallest_d2": 607,
+      "coprime_pair_exists": false
+     }
+    },
+    "n_passing_pairs": 2,
+    "residue_d1_set": [
+     9,
+     5463
+    ]
+   }
+  },
+  "436801": {
+   "branch_1": {
+    "d1pass": {
+     "34": {
+      "n_passing_d2": 1,
+      "smallest_d2": 803,
+      "coprime_pair_exists": true
+     },
+     "68": {
+      "n_passing_d2": 1,
+      "smallest_d2": 1606,
+      "coprime_pair_exists": false
+     },
+     "136": {
+      "n_passing_d2": 1,
+      "smallest_d2": 3212,
+      "coprime_pair_exists": false
+     },
+     "803": {
+      "n_passing_d2": 1,
+      "smallest_d2": 34,
+      "coprime_pair_exists": true
+     },
+     "1606": {
+      "n_passing_d2": 1,
+      "smallest_d2": 68,
+      "coprime_pair_exists": false
+     },
+     "3212": {
+      "n_passing_d2": 1,
+      "smallest_d2": 136,
+      "coprime_pair_exists": false
+     }
+    },
+    "n_passing_pairs": 6,
+    "residue_d1_set": [
+     34,
+     68,
+     136,
+     803,
+     1606,
+     3212
+    ]
+   },
+   "branch_2": {
+    "d1pass": {
+     "11": {
+      "n_passing_d2": 1,
+      "smallest_d2": 34,
+      "coprime_pair_exists": true
+     },
+     "22": {
+      "n_passing_d2": 1,
+      "smallest_d2": 68,
+      "coprime_pair_exists": false
+     },
+     "44": {
+      "n_passing_d2": 1,
+      "smallest_d2": 136,
+      "coprime_pair_exists": false
+     },
+     "73": {
+      "n_passing_d2": 1,
+      "smallest_d2": 34,
+      "coprime_pair_exists": true
+     },
+     "146": {
+      "n_passing_d2": 1,
+      "smallest_d2": 68,
+      "coprime_pair_exists": false
+     },
+     "292": {
+      "n_passing_d2": 1,
+      "smallest_d2": 136,
+      "coprime_pair_exists": false
+     },
+     "803": {
+      "n_passing_d2": 3,
+      "smallest_d2": 2,
+      "coprime_pair_exists": true
+     },
+     "1606": {
+      "n_passing_d2": 3,
+      "smallest_d2": 4,
+      "coprime_pair_exists": false
+     },
+     "3212": {
+      "n_passing_d2": 3,
+      "smallest_d2": 8,
+      "coprime_pair_exists": false
+     },
+     "13651": {
+      "n_passing_d2": 1,
+      "smallest_d2": 34,
+      "coprime_pair_exists": false
+     },
+     "27302": {
+      "n_passing_d2": 1,
+      "smallest_d2": 68,
+      "coprime_pair_exists": false
+     },
+     "54604": {
+      "n_passing_d2": 1,
+      "smallest_d2": 136,
+      "coprime_pair_exists": false
+     }
+    },
+    "n_passing_pairs": 18,
+    "residue_d1_set": [
+     11,
+     22,
+     44,
+     73,
+     146,
+     292,
+     803,
+     1606,
+     3212,
+     13651,
+     27302,
+     54604
+    ]
+   }
+  },
+  "496609": {
+   "branch_1": {
+    "d1pass": {
+     "19": {
+      "n_passing_d2": 1,
+      "smallest_d2": 1307,
+      "coprime_pair_exists": true
+     },
+     "95": {
+      "n_passing_d2": 1,
+      "smallest_d2": 6535,
+      "coprime_pair_exists": false
+     },
+     "1307": {
+      "n_passing_d2": 1,
+      "smallest_d2": 19,
+      "coprime_pair_exists": true
+     },
+     "6535": {
+      "n_passing_d2": 1,
+      "smallest_d2": 95,
+      "coprime_pair_exists": false
+     }
+    },
+    "n_passing_pairs": 4,
+    "residue_d1_set": [
+     19,
+     95,
+     1307,
+     6535
+    ]
+   },
+   "branch_2": {
+    "d1pass": {
+     "95": {
+      "n_passing_d2": 1,
+      "smallest_d2": 1,
+      "coprime_pair_exists": true
+     },
+     "124165": {
+      "n_passing_d2": 1,
+      "smallest_d2": 1307,
+      "coprime_pair_exists": false
+     }
+    },
+    "n_passing_pairs": 2,
+    "residue_d1_set": [
+     95,
+     124165
+    ]
+   }
+  },
+  "695689": {
+   "branch_1": {
+    "d1pass": {},
+    "n_passing_pairs": 0,
+    "residue_d1_set": []
+   },
+   "branch_2": {
+    "d1pass": {
+     "17": {
+      "n_passing_d2": 1,
+      "smallest_d2": 787,
+      "coprime_pair_exists": true
+     },
+     "221": {
+      "n_passing_d2": 1,
+      "smallest_d2": 10231,
+      "coprime_pair_exists": false
+     }
+    },
+    "n_passing_pairs": 2,
+    "residue_d1_set": [
+     17,
+     221
+    ]
+   }
+  },
+  "944329": {
+   "branch_1": {
+    "d1pass": {
+     "2": {
+      "n_passing_d2": 1,
+      "smallest_d2": 327,
+      "coprime_pair_exists": true
+     },
+     "38": {
+      "n_passing_d2": 1,
+      "smallest_d2": 6213,
+      "coprime_pair_exists": false
+     },
+     "109": {
+      "n_passing_d2": 1,
+      "smallest_d2": 361,
+      "coprime_pair_exists": true
+     },
+     "218": {
+      "n_passing_d2": 1,
+      "smallest_d2": 722,
+      "coprime_pair_exists": false
+     },
+     "327": {
+      "n_passing_d2": 2,
+      "smallest_d2": 2,
+      "coprime_pair_exists": true
+     },
+     "361": {
+      "n_passing_d2": 1,
+      "smallest_d2": 109,
+      "coprime_pair_exists": true
+     },
+     "654": {
+      "n_passing_d2": 1,
+      "smallest_d2": 2166,
+      "coprime_pair_exists": false
+     },
+     "722": {
+      "n_passing_d2": 2,
+      "smallest_d2": 218,
+      "coprime_pair_exists": false
+     },
+     "1083": {
+      "n_passing_d2": 1,
+      "smallest_d2": 327,
+      "coprime_pair_exists": false
+     },
+     "2166": {
+      "n_passing_d2": 1,
+      "smallest_d2": 654,
+      "coprime_pair_exists": false
+     },
+     "6213": {
+      "n_passing_d2": 1,
+      "smallest_d2": 38,
+      "coprime_pair_exists": false
+     },
+     "118047": {
+      "n_passing_d2": 1,
+      "smallest_d2": 722,
+      "coprime_pair_exists": false
+     }
+    },
+    "n_passing_pairs": 14,
+    "residue_d1_set": [
+     2,
+     38,
+     109,
+     218,
+     327,
+     361,
+     654,
+     722,
+     1083,
+     2166,
+     6213,
+     118047
+    ]
+   },
+   "branch_2": {
+    "d1pass": {
+     "3": {
+      "n_passing_d2": 1,
+      "smallest_d2": 361,
+      "coprime_pair_exists": true
+     },
+     "6": {
+      "n_passing_d2": 1,
+      "smallest_d2": 722,
+      "coprime_pair_exists": false
+     },
+     "38": {
+      "n_passing_d2": 1,
+      "smallest_d2": 327,
+      "coprime_pair_exists": true
+     },
+     "109": {
+      "n_passing_d2": 1,
+      "smallest_d2": 19,
+      "coprime_pair_exists": true
+     },
+     "218": {
+      "n_passing_d2": 1,
+      "smallest_d2": 38,
+      "coprime_pair_exists": false
+     },
+     "327": {
+      "n_passing_d2": 2,
+      "smallest_d2": 57,
+      "coprime_pair_exists": false
+     },
+     "654": {
+      "n_passing_d2": 2,
+      "smallest_d2": 114,
+      "coprime_pair_exists": false
+     },
+     "722": {
+      "n_passing_d2": 1,
+      "smallest_d2": 6213,
+      "coprime_pair_exists": false
+     },
+     "2071": {
+      "n_passing_d2": 1,
+      "smallest_d2": 361,
+      "coprime_pair_exists": false
+     },
+     "4142": {
+      "n_passing_d2": 1,
+      "smallest_d2": 722,
+      "coprime_pair_exists": false
+     },
+     "6213": {
+      "n_passing_d2": 2,
+      "smallest_d2": 2,
+      "coprime_pair_exists": true
+     },
+     "12426": {
+      "n_passing_d2": 1,
+      "smallest_d2": 2166,
+      "coprime_pair_exists": false
+     },
+     "118047": {
+      "n_passing_d2": 1,
+      "smallest_d2": 38,
+      "coprime_pair_exists": false
+     }
+    },
+    "n_passing_pairs": 16,
+    "residue_d1_set": [
+     3,
+     6,
+     38,
+     109,
+     218,
+     327,
+     654,
+     722,
+     2071,
+     4142,
+     6213,
+     12426,
+     118047
+    ]
+   }
+  },
+  "1430641": {
+   "branch_1": {
+    "d1pass": {},
+    "n_passing_pairs": 0,
+    "residue_d1_set": []
+   },
+   "branch_2": {
+    "d1pass": {
+     "51": {
+      "n_passing_d2": 1,
+      "smallest_d2": 1,
+      "coprime_pair_exists": true
+     },
+     "21039": {
+      "n_passing_d2": 1,
+      "smallest_d2": 1,
+      "coprime_pair_exists": true
+     },
+     "357663": {
+      "n_passing_d2": 2,
+      "smallest_d2": 17,
+      "coprime_pair_exists": false
+     }
+    },
+    "n_passing_pairs": 4,
+    "residue_d1_set": [
+     51,
+     21039,
+     357663
+    ]
+   }
+  }
+ }
+}

@@ -98,7 +98,30 @@ match this graded verdict: the components are presented as a
 certified computational result at stated bounds (Component 1),
 as a decided instance of a named framework statement (Component 2),
 and as two pattern-level lemmas with their attribution to Dahan
-stated exactly (Component 3), and as four subgroup-class
+stated exactly (Component 3), as four subgroup-class
 pattern statements with their attributions and qualifiers
-stated exactly (Component 4), with this file attached. Any stronger description, by anyone,
+stated exactly (Component 4), and as a catalogue and
+measurement record inside a classical programme, with its
+per-item verdicts — one item found in secondary literature and
+presented as a tool — stated exactly (Component 5), with this
+file attached. Any stronger description, by anyone,
 exceeds what the search supports.
+
+## Component 5 audit verdicts (detail)
+
+Component 5's audit is included in full at
+bundle3/audit/NOVELTY_AUDIT_3.md. Its verdicts, carried exactly:
+Item G — not found in search, at the stated limits, with the
+criterion itself found in primary (Lopez's Type A via Dahan
+Paper I Proposition 5.4(a)); Item H, the (DIV-OBL-CHAIN)
+criterion — FOUND-IN-SECONDARY (standard zero-sum theory
+material), presented in the package only as a tool note, never
+as a result; Item I — not found in search, at the stated limits,
+with the mechanism (Dahan's Theorem 2.3 per class) and the
+prototype class found in primary as classical, and the covering
+programme credited to Lopez. The audit's limits are part of
+these verdicts: pdftotext extractions; Lopez read via Dahan's
+section 5.2 transmission plus arXiv abstract/introduction, not
+line-by-line; Vaughan 1970 body unread (category argument);
+Terzi cited from the corpus's secondary record; no MathSciNet
+or zbMATH; open web + arXiv only.

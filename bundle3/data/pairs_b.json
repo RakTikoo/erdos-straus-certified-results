@@ -1,0 +1,900 @@
+{
+ "2521": {
+  "branch_1": {
+   "d1pass": {
+    "2": {
+     "n_passing_d2": 1,
+     "smallest_d2": 159,
+     "coprime_pair_exists": true
+    },
+    "4": {
+     "n_passing_d2": 1,
+     "smallest_d2": 318,
+     "coprime_pair_exists": false
+    },
+    "159": {
+     "n_passing_d2": 1,
+     "smallest_d2": 2,
+     "coprime_pair_exists": true
+    },
+    "318": {
+     "n_passing_d2": 1,
+     "smallest_d2": 4,
+     "coprime_pair_exists": false
+    }
+   },
+   "n_passing_pairs": 4,
+   "passing_pairs": [
+    [
+     2,
+     159,
+     1
+    ],
+    [
+     4,
+     318,
+     2
+    ],
+    [
+     159,
+     2,
+     1
+    ],
+    [
+     318,
+     4,
+     2
+    ]
+   ],
+   "residue_d1_set": [
+    2,
+    4,
+    159,
+    318
+   ]
+  },
+  "branch_2": {
+   "d1pass": {
+    "3": {
+     "n_passing_d2": 1,
+     "smallest_d2": 4,
+     "coprime_pair_exists": true
+    },
+    "159": {
+     "n_passing_d2": 1,
+     "smallest_d2": 212,
+     "coprime_pair_exists": false
+    }
+   },
+   "n_passing_pairs": 2,
+   "passing_pairs": [
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     159,
+     212,
+     53
+    ]
+   ],
+   "residue_d1_set": [
+    3,
+    159
+   ]
+  }
+ },
+ "21841": {
+  "branch_1": {
+   "d1pass": {
+    "9": {
+     "n_passing_d2": 1,
+     "smallest_d2": 607,
+     "coprime_pair_exists": true
+    },
+    "607": {
+     "n_passing_d2": 1,
+     "smallest_d2": 9,
+     "coprime_pair_exists": true
+    }
+   },
+   "n_passing_pairs": 2,
+   "passing_pairs": [
+    [
+     9,
+     607,
+     1
+    ],
+    [
+     607,
+     9,
+     1
+    ]
+   ],
+   "residue_d1_set": [
+    9,
+    607
+   ]
+  },
+  "branch_2": {
+   "d1pass": {
+    "9": {
+     "n_passing_d2": 1,
+     "smallest_d2": 1,
+     "coprime_pair_exists": true
+    },
+    "5463": {
+     "n_passing_d2": 1,
+     "smallest_d2": 607,
+     "coprime_pair_exists": false
+    }
+   },
+   "n_passing_pairs": 2,
+   "passing_pairs": [
+    [
+     9,
+     1,
+     1
+    ],
+    [
+     5463,
+     607,
+     607
+    ]
+   ],
+   "residue_d1_set": [
+    9,
+    5463
+   ]
+  }
+ },
+ "436801": {
+  "branch_1": {
+   "d1pass": {
+    "34": {
+     "n_passing_d2": 1,
+     "smallest_d2": 803,
+     "coprime_pair_exists": true
+    },
+    "68": {
+     "n_passing_d2": 1,
+     "smallest_d2": 1606,
+     "coprime_pair_exists": false
+    },
+    "136": {
+     "n_passing_d2": 1,
+     "smallest_d2": 3212,
+     "coprime_pair_exists": false
+    },
+    "803": {
+     "n_passing_d2": 1,
+     "smallest_d2": 34,
+     "coprime_pair_exists": true
+    },
+    "1606": {
+     "n_passing_d2": 1,
+     "smallest_d2": 68,
+     "coprime_pair_exists": false
+    },
+    "3212": {
+     "n_passing_d2": 1,
+     "smallest_d2": 136,
+     "coprime_pair_exists": false
+    }
+   },
+   "n_passing_pairs": 6,
+   "passing_pairs": [
+    [
+     34,
+     803,
+     1
+    ],
+    [
+     68,
+     1606,
+     2
+    ],
+    [
+     136,
+     3212,
+     4
+    ],
+    [
+     803,
+     34,
+     1
+    ],
+    [
+     1606,
+     68,
+     2
+    ],
+    [
+     3212,
+     136,
+     4
+    ]
+   ],
+   "residue_d1_set": [
+    34,
+    68,
+    136,
+    803,
+    1606,
+    3212
+   ]
+  },
+  "branch_2": {
+   "d1pass": {
+    "11": {
+     "n_passing_d2": 1,
+     "smallest_d2": 34,
+     "coprime_pair_exists": true
+    },
+    "22": {
+     "n_passing_d2": 1,
+     "smallest_d2": 68,
+     "coprime_pair_exists": false
+    },
+    "44": {
+     "n_passing_d2": 1,
+     "smallest_d2": 136,
+     "coprime_pair_exists": false
+    },
+    "73": {
+     "n_passing_d2": 1,
+     "smallest_d2": 34,
+     "coprime_pair_exists": true
+    },
+    "146": {
+     "n_passing_d2": 1,
+     "smallest_d2": 68,
+     "coprime_pair_exists": false
+    },
+    "292": {
+     "n_passing_d2": 1,
+     "smallest_d2": 136,
+     "coprime_pair_exists": false
+    },
+    "803": {
+     "n_passing_d2": 3,
+     "smallest_d2": 2,
+     "coprime_pair_exists": true
+    },
+    "1606": {
+     "n_passing_d2": 3,
+     "smallest_d2": 4,
+     "coprime_pair_exists": false
+    },
+    "3212": {
+     "n_passing_d2": 3,
+     "smallest_d2": 8,
+     "coprime_pair_exists": false
+    },
+    "13651": {
+     "n_passing_d2": 1,
+     "smallest_d2": 34,
+     "coprime_pair_exists": false
+    },
+    "27302": {
+     "n_passing_d2": 1,
+     "smallest_d2": 68,
+     "coprime_pair_exists": false
+    },
+    "54604": {
+     "n_passing_d2": 1,
+     "smallest_d2": 136,
+     "coprime_pair_exists": false
+    }
+   },
+   "n_passing_pairs": 18,
+   "passing_pairs": [
+    [
+     11,
+     34,
+     1
+    ],
+    [
+     22,
+     68,
+     2
+    ],
+    [
+     44,
+     136,
+     4
+    ],
+    [
+     73,
+     34,
+     1
+    ],
+    [
+     146,
+     68,
+     2
+    ],
+    [
+     292,
+     136,
+     4
+    ],
+    [
+     803,
+     2,
+     1
+    ],
+    [
+     803,
+     374,
+     11
+    ],
+    [
+     803,
+     2482,
+     73
+    ],
+    [
+     1606,
+     4,
+     2
+    ],
+    [
+     1606,
+     748,
+     22
+    ],
+    [
+     1606,
+     4964,
+     146
+    ],
+    [
+     3212,
+     8,
+     4
+    ],
+    [
+     3212,
+     1496,
+     44
+    ],
+    [
+     3212,
+     9928,
+     292
+    ],
+    [
+     13651,
+     34,
+     17
+    ],
+    [
+     27302,
+     68,
+     34
+    ],
+    [
+     54604,
+     136,
+     68
+    ]
+   ],
+   "residue_d1_set": [
+    11,
+    22,
+    44,
+    73,
+    146,
+    292,
+    803,
+    1606,
+    3212,
+    13651,
+    27302,
+    54604
+   ]
+  }
+ },
+ "496609": {
+  "branch_1": {
+   "d1pass": {
+    "19": {
+     "n_passing_d2": 1,
+     "smallest_d2": 1307,
+     "coprime_pair_exists": true
+    },
+    "95": {
+     "n_passing_d2": 1,
+     "smallest_d2": 6535,
+     "coprime_pair_exists": false
+    },
+    "1307": {
+     "n_passing_d2": 1,
+     "smallest_d2": 19,
+     "coprime_pair_exists": true
+    },
+    "6535": {
+     "n_passing_d2": 1,
+     "smallest_d2": 95,
+     "coprime_pair_exists": false
+    }
+   },
+   "n_passing_pairs": 4,
+   "passing_pairs": [
+    [
+     19,
+     1307,
+     1
+    ],
+    [
+     95,
+     6535,
+     5
+    ],
+    [
+     1307,
+     19,
+     1
+    ],
+    [
+     6535,
+     95,
+     5
+    ]
+   ],
+   "residue_d1_set": [
+    19,
+    95,
+    1307,
+    6535
+   ]
+  },
+  "branch_2": {
+   "d1pass": {
+    "95": {
+     "n_passing_d2": 1,
+     "smallest_d2": 1,
+     "coprime_pair_exists": true
+    },
+    "124165": {
+     "n_passing_d2": 1,
+     "smallest_d2": 1307,
+     "coprime_pair_exists": false
+    }
+   },
+   "n_passing_pairs": 2,
+   "passing_pairs": [
+    [
+     95,
+     1,
+     1
+    ],
+    [
+     124165,
+     1307,
+     1307
+    ]
+   ],
+   "residue_d1_set": [
+    95,
+    124165
+   ]
+  }
+ },
+ "695689": {
+  "branch_1": {
+   "d1pass": {},
+   "n_passing_pairs": 0,
+   "passing_pairs": [],
+   "residue_d1_set": []
+  },
+  "branch_2": {
+   "d1pass": {
+    "17": {
+     "n_passing_d2": 1,
+     "smallest_d2": 787,
+     "coprime_pair_exists": true
+    },
+    "221": {
+     "n_passing_d2": 1,
+     "smallest_d2": 10231,
+     "coprime_pair_exists": false
+    }
+   },
+   "n_passing_pairs": 2,
+   "passing_pairs": [
+    [
+     17,
+     787,
+     1
+    ],
+    [
+     221,
+     10231,
+     13
+    ]
+   ],
+   "residue_d1_set": [
+    17,
+    221
+   ]
+  }
+ },
+ "944329": {
+  "branch_1": {
+   "d1pass": {
+    "2": {
+     "n_passing_d2": 1,
+     "smallest_d2": 327,
+     "coprime_pair_exists": true
+    },
+    "38": {
+     "n_passing_d2": 1,
+     "smallest_d2": 6213,
+     "coprime_pair_exists": false
+    },
+    "109": {
+     "n_passing_d2": 1,
+     "smallest_d2": 361,
+     "coprime_pair_exists": true
+    },
+    "218": {
+     "n_passing_d2": 1,
+     "smallest_d2": 722,
+     "coprime_pair_exists": false
+    },
+    "327": {
+     "n_passing_d2": 2,
+     "smallest_d2": 2,
+     "coprime_pair_exists": true
+    },
+    "361": {
+     "n_passing_d2": 1,
+     "smallest_d2": 109,
+     "coprime_pair_exists": true
+    },
+    "654": {
+     "n_passing_d2": 1,
+     "smallest_d2": 2166,
+     "coprime_pair_exists": false
+    },
+    "722": {
+     "n_passing_d2": 2,
+     "smallest_d2": 218,
+     "coprime_pair_exists": false
+    },
+    "1083": {
+     "n_passing_d2": 1,
+     "smallest_d2": 327,
+     "coprime_pair_exists": false
+    },
+    "2166": {
+     "n_passing_d2": 1,
+     "smallest_d2": 654,
+     "coprime_pair_exists": false
+    },
+    "6213": {
+     "n_passing_d2": 1,
+     "smallest_d2": 38,
+     "coprime_pair_exists": false
+    },
+    "118047": {
+     "n_passing_d2": 1,
+     "smallest_d2": 722,
+     "coprime_pair_exists": false
+    }
+   },
+   "n_passing_pairs": 14,
+   "passing_pairs": [
+    [
+     2,
+     327,
+     1
+    ],
+    [
+     38,
+     6213,
+     19
+    ],
+    [
+     109,
+     361,
+     1
+    ],
+    [
+     218,
+     722,
+     2
+    ],
+    [
+     327,
+     2,
+     1
+    ],
+    [
+     327,
+     1083,
+     3
+    ],
+    [
+     361,
+     109,
+     1
+    ],
+    [
+     654,
+     2166,
+     6
+    ],
+    [
+     722,
+     218,
+     2
+    ],
+    [
+     722,
+     118047,
+     361
+    ],
+    [
+     1083,
+     327,
+     3
+    ],
+    [
+     2166,
+     654,
+     6
+    ],
+    [
+     6213,
+     38,
+     19
+    ],
+    [
+     118047,
+     722,
+     361
+    ]
+   ],
+   "residue_d1_set": [
+    2,
+    38,
+    109,
+    218,
+    327,
+    361,
+    654,
+    722,
+    1083,
+    2166,
+    6213,
+    118047
+   ]
+  },
+  "branch_2": {
+   "d1pass": {
+    "3": {
+     "n_passing_d2": 1,
+     "smallest_d2": 361,
+     "coprime_pair_exists": true
+    },
+    "6": {
+     "n_passing_d2": 1,
+     "smallest_d2": 722,
+     "coprime_pair_exists": false
+    },
+    "38": {
+     "n_passing_d2": 1,
+     "smallest_d2": 327,
+     "coprime_pair_exists": true
+    },
+    "109": {
+     "n_passing_d2": 1,
+     "smallest_d2": 19,
+     "coprime_pair_exists": true
+    },
+    "218": {
+     "n_passing_d2": 1,
+     "smallest_d2": 38,
+     "coprime_pair_exists": false
+    },
+    "327": {
+     "n_passing_d2": 2,
+     "smallest_d2": 57,
+     "coprime_pair_exists": false
+    },
+    "654": {
+     "n_passing_d2": 2,
+     "smallest_d2": 114,
+     "coprime_pair_exists": false
+    },
+    "722": {
+     "n_passing_d2": 1,
+     "smallest_d2": 6213,
+     "coprime_pair_exists": false
+    },
+    "2071": {
+     "n_passing_d2": 1,
+     "smallest_d2": 361,
+     "coprime_pair_exists": false
+    },
+    "4142": {
+     "n_passing_d2": 1,
+     "smallest_d2": 722,
+     "coprime_pair_exists": false
+    },
+    "6213": {
+     "n_passing_d2": 2,
+     "smallest_d2": 2,
+     "coprime_pair_exists": true
+    },
+    "12426": {
+     "n_passing_d2": 1,
+     "smallest_d2": 2166,
+     "coprime_pair_exists": false
+    },
+    "118047": {
+     "n_passing_d2": 1,
+     "smallest_d2": 38,
+     "coprime_pair_exists": false
+    }
+   },
+   "n_passing_pairs": 16,
+   "passing_pairs": [
+    [
+     3,
+     361,
+     1
+    ],
+    [
+     6,
+     722,
+     2
+    ],
+    [
+     38,
+     327,
+     1
+    ],
+    [
+     109,
+     19,
+     1
+    ],
+    [
+     218,
+     38,
+     2
+    ],
+    [
+     327,
+     57,
+     3
+    ],
+    [
+     327,
+     39349,
+     109
+    ],
+    [
+     654,
+     114,
+     6
+    ],
+    [
+     654,
+     78698,
+     218
+    ],
+    [
+     722,
+     6213,
+     19
+    ],
+    [
+     2071,
+     361,
+     19
+    ],
+    [
+     4142,
+     722,
+     38
+    ],
+    [
+     6213,
+     2,
+     1
+    ],
+    [
+     6213,
+     1083,
+     57
+    ],
+    [
+     12426,
+     2166,
+     114
+    ],
+    [
+     118047,
+     38,
+     19
+    ]
+   ],
+   "residue_d1_set": [
+    3,
+    6,
+    38,
+    109,
+    218,
+    327,
+    654,
+    722,
+    2071,
+    4142,
+    6213,
+    12426,
+    118047
+   ]
+  }
+ },
+ "1430641": {
+  "branch_1": {
+   "d1pass": {},
+   "n_passing_pairs": 0,
+   "passing_pairs": [],
+   "residue_d1_set": []
+  },
+  "branch_2": {
+   "d1pass": {
+    "51": {
+     "n_passing_d2": 1,
+     "smallest_d2": 1,
+     "coprime_pair_exists": true
+    },
+    "21039": {
+     "n_passing_d2": 1,
+     "smallest_d2": 1,
+     "coprime_pair_exists": true
+    },
+    "357663": {
+     "n_passing_d2": 2,
+     "smallest_d2": 17,
+     "coprime_pair_exists": false
+    }
+   },
+   "n_passing_pairs": 4,
+   "passing_pairs": [
+    [
+     51,
+     1,
+     1
+    ],
+    [
+     21039,
+     1,
+     1
+    ],
+    [
+     357663,
+     17,
+     17
+    ],
+    [
+     357663,
+     7013,
+     7013
+    ]
+   ],
+   "residue_d1_set": [
+    51,
+    21039,
+    357663
+   ]
+  }
+ }
+}

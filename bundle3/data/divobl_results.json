@@ -1,0 +1,142 @@
+{
+ "controls": {
+  "C0": "PASS",
+  "C1": "PASS",
+  "C2": "PASS",
+  "C3": "PASS",
+  "C4": "PASS",
+  "C5": "PASS",
+  "C4_pairs_checked": 459
+ },
+ "Q1": {
+  "exc": {
+   "canon_obl": 2992,
+   "either_canon": 2992,
+   "either_anyc": 3047,
+   "total": 3054
+  },
+  "nonexc": {
+   "canon_obl": 11282,
+   "either_canon": 11282,
+   "either_anyc": 11321,
+   "total": 11321
+  }
+ },
+ "canon_obl_split_allrows": {
+  "obl1_only": 471,
+  "obl2_only": 609,
+  "both": 13194,
+  "neither": 101
+ },
+ "failure_split": {
+  "exc": {
+   "H": 0,
+   "B": 62
+  },
+  "nonexc": {
+   "H": 0,
+   "B": 39
+  }
+ },
+ "satisfiable_but_I1_proper_subset_of_H": {
+  "exc": 603,
+  "nonexc": 1286
+ },
+ "satisfiable_total": {
+  "exc": 2992,
+  "nonexc": 11282
+ },
+ "per_c_sweep_counts": {
+  "3": {
+   "obl1_exc": 1558,
+   "obl2_exc": 1558,
+   "obl1_nonexc": 6244,
+   "obl2_nonexc": 6244
+  },
+  "7": {
+   "obl1_exc": 1506,
+   "obl2_exc": 1576,
+   "obl1_nonexc": 8547,
+   "obl2_nonexc": 8720
+  },
+  "11": {
+   "obl1_exc": 994,
+   "obl2_exc": 1005,
+   "obl1_nonexc": 7003,
+   "obl2_nonexc": 6590
+  },
+  "15": {
+   "obl1_exc": 1692,
+   "obl2_exc": 1764,
+   "obl1_nonexc": 7091,
+   "obl2_nonexc": 6867
+  },
+  "19": {
+   "obl1_exc": 471,
+   "obl2_exc": 613,
+   "obl1_nonexc": 2213,
+   "obl2_nonexc": 1907
+  },
+  "23": {
+   "obl1_exc": 1465,
+   "obl2_exc": 1457,
+   "obl1_nonexc": 7129,
+   "obl2_nonexc": 6979
+  },
+  "27": {
+   "obl1_exc": 476,
+   "obl2_exc": 471,
+   "obl1_nonexc": 1523,
+   "obl2_nonexc": 1595
+  },
+  "31": {
+   "obl1_exc": 741,
+   "obl2_exc": 778,
+   "obl1_nonexc": 3106,
+   "obl2_nonexc": 3344
+  },
+  "35": {
+   "obl1_exc": 619,
+   "obl2_exc": 637,
+   "obl1_nonexc": 2632,
+   "obl2_nonexc": 2410
+  },
+  "39": {
+   "obl1_exc": 938,
+   "obl2_exc": 967,
+   "obl1_nonexc": 3702,
+   "obl2_nonexc": 3678
+  },
+  "43": {
+   "obl1_exc": 244,
+   "obl2_exc": 224,
+   "obl1_nonexc": 969,
+   "obl2_nonexc": 933
+  },
+  "47": {
+   "obl1_exc": 1107,
+   "obl2_exc": 1138,
+   "obl1_nonexc": 4222,
+   "obl2_nonexc": 4111
+  },
+  "51": {
+   "obl1_exc": 180,
+   "obl2_exc": 190,
+   "obl1_nonexc": 830,
+   "obl2_nonexc": 842
+  },
+  "55": {
+   "obl1_exc": 515,
+   "obl2_exc": 542,
+   "obl1_nonexc": 1794,
+   "obl2_nonexc": 1928
+  },
+  "59": {
+   "obl1_exc": 422,
+   "obl2_exc": 424,
+   "obl1_nonexc": 1473,
+   "obl2_nonexc": 1297
+  }
+ },
+ "n_failures": 101
+}
